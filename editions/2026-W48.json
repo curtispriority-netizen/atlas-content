@@ -1,0 +1,1285 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-W48",
+  "published_at": "2026-11-24T21:15:44.294022+00:00",
+  "verdict": "4 full-text studies: AI-appraised, then checked by a second AI model and by code against the source. AI-checked, not clinician-reviewed. Treat judgements as a first draft.",
+  "quiet_week": true,
+  "items": [
+    {
+      "region": "lumbar",
+      "title": "Moving cupping lowered multifidus stiffness",
+      "evidence_tag": "emerging",
+      "evidence_note": "Challenge pick: chosen to test usual physio practice. Single sham-controlled RCT with an objective ultrasound outcome.",
+      "confidence": "certain",
+      "confidence_note": "Primary outcome, methods, harms, and funding were all reported in the full text.",
+      "impact": "changes_what_i_say",
+      "impact_line": "May change what I say about tissue stiffness, not a proven treatment for pain or disability.",
+      "summary": [
+        "68 randomised; 66 analysed per protocol.",
+        "Primary outcome was blinded SWE of lumbar multifidus.",
+        "Sham control matched most treatment features except negative pressure.",
+        "Pain improved more with moving cupping, but disability and quality of life did not."
+      ],
+      "pico": {
+        "p": "Adults with chronic low back pain",
+        "i": "Short-course moving cupping",
+        "c": "Sham cupping",
+        "o": "Lumbar multifidus shear modulus by SWE"
+      },
+      "key_numbers": [
+        {
+          "value": "68",
+          "label": "randomised"
+        },
+        {
+          "value": "66",
+          "label": "per protocol"
+        },
+        {
+          "value": "60.23",
+          "label": "baseline SWE"
+        },
+        {
+          "value": "10.84",
+          "label": "post SWE"
+        }
+      ],
+      "limits": [
+        "Single centre; single country.",
+        "Short 3-week study period.",
+        "Primary result reported as P < .001, not an effect estimate.",
+        "Some baseline imbalance in pain duration and office-work proportions despite non-significant tests.",
+        "Study-specific SWE reliability was not measured."
+      ],
+      "condition": "Chronic low back pain",
+      "playbook_step": "treat",
+      "bottom_line": "This trial suggests moving cupping can reduce measured multifidus stiffness over 2 weeks, but the clinical meaning is uncertain because pain, disability, and quality-of-life effects were not convincing and the primary estimate was not reported as a between-group effect size.",
+      "methods": {
+        "design": "Single-centre parallel-arm sham-controlled randomised trial",
+        "setting": "Pusan National University Korean Medicine Hospital, Korea",
+        "participants": "Adults with chronic low back pain",
+        "intervention": "Short course of moving cupping",
+        "comparator": "Identical sham procedure",
+        "follow_up": "End of treatment and 1 week later",
+        "primary_outcome": "Lumbar multifidus shear modulus by shear wave elastography"
+      },
+      "results": [
+        {
+          "outcome": "SWE",
+          "timepoint": "2 weeks",
+          "result": "60.23 to 10.84 kPa with moving cupping; 57.54 to 39.41 kPa with sham",
+          "effect": "P < .001",
+          "meaning": "Stiffness fell more with moving cupping",
+          "detail": "The paper reports a significant group × time interaction for the primary outcome, but not the between-group difference in kPa change.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "SWE",
+          "timepoint": "1 week post",
+          "result": "15.42 kPa versus 44.88 kPa at follow-up",
+          "effect": "−0.88 kPa (95% CI −7.99 to 6.24)",
+          "meaning": "No clear maintained between-group difference",
+          "detail": "The between-group difference in change from end of treatment to follow-up was not statistically significant.",
+          "verdict": "no_difference"
+        },
+        {
+          "outcome": "Pain",
+          "timepoint": "2 weeks",
+          "result": "5.68 to 2.78 versus 5.41 to 3.29",
+          "effect": "P < .001",
+          "meaning": "Pain fell more with moving cupping",
+          "detail": "Secondary patient-reported outcome; the paper calls this exploratory and says the between-group difference was smaller than commonly cited minimal clinically important thresholds.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "Disability",
+          "timepoint": "2 weeks",
+          "result": "20.52 to 10.90 versus 23.92 to 15.16",
+          "effect": "P = .579",
+          "meaning": "No clear between-group difference",
+          "detail": "The group × time interaction was not significant for ODI.",
+          "verdict": "no_difference"
+        }
+      ],
+      "how_to_apply": [
+        "Do not treat this as proof of better pain or function.",
+        "If used, frame it as an adjunct before active rehab, not a stand-alone treatment.",
+        "Expect a short-term change in measured stiffness more than a patient-important outcome.",
+        "Use caution if the goal is symptom relief rather than tissue-mechanics change."
+      ],
+      "applies_to": [
+        "Adults with chronic low back pain",
+        "Short courses of outpatient cupping",
+        "Settings that can do SWE or similar objective measures"
+      ],
+      "not_for": [
+        "Claims of established pain relief",
+        "Claims of improved disability or quality of life",
+        "Patients for whom changing stiffness may be undesirable"
+      ],
+      "appraisal": {
+        "certainty": "low",
+        "strengths": [
+          "Sham control",
+          "Randomised allocation",
+          "Outcome assessor blinded",
+          "Protocol registered",
+          "Primary outcome prespecified",
+          "No attrition after treatment started"
+        ],
+        "weaknesses": [
+          "Single centre",
+          "Short follow-up",
+          "Participant blinding was incomplete",
+          "Primary effect size not reported as a between-group estimate",
+          "No own-study SWE reliability",
+          "Physical activity not tracked"
+        ],
+        "funding_conflicts": "Supported by KHIDI grant RS-2020-KH087677; funder had no role. Authors reported no conflicts.",
+        "appraised_from": "full_text",
+        "tool": "RoB 2",
+        "overall_risk_of_bias": "some concerns",
+        "domains": [
+          {
+            "domain": "Randomisation process",
+            "judgement": "low",
+            "reason": "Computer sequence with opaque envelopes and no baseline imbalance.",
+            "support": "Methods P55, P61; baseline table P94-P125."
+          },
+          {
+            "domain": "Deviations from intended interventions",
+            "judgement": "some concerns",
+            "reason": "Participants and provider were unblinded, although the assessor was blinded and the primary outcome was objective.",
+            "support": "Methods P62; limitations P224."
+          },
+          {
+            "domain": "Missing outcome data",
+            "judgement": "low",
+            "reason": "Only 2 of 68 did not start treatment and no one was lost after that.",
+            "support": "Results P89, P92-P93."
+          },
+          {
+            "domain": "Measurement of the outcome",
+            "judgement": "low",
+            "reason": "SWE was measured by a blinded assessor using a standardised protocol.",
+            "support": "Methods P62, P73; limitations P225."
+          },
+          {
+            "domain": "Selection of the reported result",
+            "judgement": "low",
+            "reason": "Trial was registered with prespecified endpoints and analysis plan before results were known.",
+            "support": "Methods P53, P85."
+          }
+        ],
+        "grade": [
+          {
+            "domain": "risk of bias",
+            "judgement": "serious",
+            "reason": "Single trial with some concerns from unblinded delivery and incomplete participant blinding."
+          },
+          {
+            "domain": "inconsistency",
+            "judgement": "not applicable",
+            "reason": "Only one trial."
+          },
+          {
+            "domain": "indirectness",
+            "judgement": "not serious",
+            "reason": "Adults with CLBP, sham comparator, and the target outcome match the question."
+          },
+          {
+            "domain": "imprecision",
+            "judgement": "serious",
+            "reason": "No CI for the primary between-group effect was reported, so precision around a clinically meaningful effect cannot be judged."
+          },
+          {
+            "domain": "publication bias",
+            "judgement": "not applicable",
+            "reason": "Cannot be assessed from one study."
+          }
+        ],
+        "clinical_significance": [
+          "MCID or smallest worthwhile change for multifidus shear modulus was not reported here, so clinical importance cannot be judged.",
+          "Pain was reported as smaller than commonly cited minimal clinically important thresholds in the discussion, but the paper did not give the threshold value.",
+          "No NNT can be derived from the reported data.",
+          "A statistically clear stiffness effect may still be clinically uncertain."
+        ],
+        "comparator_fairness": [
+          "Sham matched the active treatment for cup, lotion, posture, duration, sessions, and operator.",
+          "Expectation control was decent because participants had no prior cupping experience.",
+          "Not a straw man comparator."
+        ],
+        "alternative_explanations": [
+          "Participant expectancy may still have influenced pain reports.",
+          "Natural recovery over 2 weeks could contribute to both arms.",
+          "Regression to the mean may explain some improvement from baseline.",
+          "Unrecorded physical activity or co-interventions could have affected stiffness and symptoms."
+        ],
+        "spin": [
+          "The abstract and conclusion stay aligned with the primary stiffness outcome.",
+          "Secondary pain findings are emphasised less than the primary result.",
+          "The paper does not overclaim disability benefit, but it does make mechanistic inferences beyond direct clinical benefit."
+        ],
+        "fit_with_evidence": [
+          "Fits the broader cupping literature as a mechanistic extension, not a practice-changing result.",
+          "Consistent with prior mixed cupping trials and with the paper's own cited review of low-quality evidence.",
+          "Does not establish a guideline-level benefit for chronic low back pain."
+        ],
+        "external_validity": [
+          "Reasonable for working-age adults with chronic low back pain seen in outpatient rehab.",
+          "Less certain for older people, athletes, or patients with different pain drivers.",
+          "Single Korean medicine hospital limits transferability to an Australian private sports-physio caseload.",
+          "The objective SWE outcome is transferable as a measurement concept, not as proof of patient benefit."
+        ],
+        "would_change_my_mind": [
+          "A larger multicentre trial with longer follow-up and a reported between-group effect with CI for pain and function.",
+          "Replication showing patient-important gains, not just lower stiffness.",
+          "Evidence that the stiffness change predicts meaningful functional recovery."
+        ],
+        "verification": {
+          "status": "disagreements",
+          "checked_by": "AI critic pass by a second model (full text); every number checked against the passages it cites; not clinician-reviewed",
+          "checked_at": "2026-11-24T21:15:44.294022+00:00",
+          "disagreements": [
+            {
+              "item": "limits[3]",
+              "first": "Habitual physical activity was not recorded.",
+              "second": "Some baseline imbalance in pain duration and office-work proportions despite non-significant tests.",
+              "why": "Visible baseline imbalances should be listed as a limitation.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.strengths[5]",
+              "first": "No loss to follow-up after allocation",
+              "second": "No attrition after treatment started",
+              "why": "Two randomised participants had no post-randomisation data.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "key findings[1]",
+              "first": "The stiffness effect persisted 1 week after treatment ended.",
+              "second": "Lower stiffness values were still observed 1 week later.",
+              "why": "Avoids overstating untested follow-up superiority.",
+              "resolved": "Second reader's version used."
+            }
+          ],
+          "external": [],
+          "external_searched": "External ratings not searched for this automated edition."
+        }
+      },
+      "patient_explanation": "This study found that moving cupping changed a scan-based measure of muscle stiffness more than sham treatment. It did not clearly improve disability, so it is not strong proof that it helps people function better.",
+      "open_questions": [
+        "Does lower multifidus stiffness lead to better function or less pain over months?",
+        "Would the result hold in a larger, blinded, multicentre trial?",
+        "Is the stiffness change clinically meaningful for patients?"
+      ],
+      "key_findings": [
+        "Moving cupping reduced multifidus shear modulus more than sham.",
+        "Lower stiffness values were still observed 1 week later.",
+        "Pain improved more, but disability and quality of life did not.",
+        "Safety data were short term and limited to this small trial."
+      ],
+      "type": "study",
+      "format": 2,
+      "item_id": "2026-W48-1",
+      "read_level": "full_text",
+      "source_ids": [
+        "study-1"
+      ],
+      "full_text": {
+        "status": "read",
+        "worth_getting": false,
+        "why": "Read the full source by AI; numbers checked against it."
+      },
+      "first_published": "2026-11-01"
+    },
+    {
+      "region": "lower limb",
+      "title": "NMT lowers lower-limb injury risk, but certainty is very low",
+      "evidence_tag": "established",
+      "evidence_note": "27 RCTs; pooled RR 0.72; very-low-certainty evidence.",
+      "confidence": "certain",
+      "confidence_note": "Full text reported methods, pooled effect, subgroup work, and GRADE.",
+      "impact": "set_expectations",
+      "impact_line": "NMT may reduce lower-limb injury risk, but very-low-certainty evidence and suspected publication bias make the true benefit uncertain.",
+      "summary": [
+        "27 RCTs, 27,663 participants, pooled RR 0.72 (95% CI 0.64–0.82).",
+        "Heterogeneity was substantial (I2 = 74%) and prediction interval crossed 1.00.",
+        "All contributing trials had at least some concerns; 1 was high risk.",
+        "Dose and modality subgroup findings were exploratory, not causal."
+      ],
+      "pico": {
+        "p": "Athletes at risk of lower-limb injury",
+        "i": "Neuromuscular training",
+        "c": "No intervention, usual warm-up, or non-NMT protocols",
+        "o": "Lower-limb injury incidence"
+      },
+      "key_numbers": [
+        {
+          "value": "27",
+          "label": "RCTs included"
+        },
+        {
+          "value": "27,663",
+          "label": "Participants total"
+        },
+        {
+          "value": "0.72",
+          "label": "Pooled RR"
+        },
+        {
+          "value": "74%",
+          "label": "Heterogeneity I2"
+        }
+      ],
+      "limits": [
+        "Most trials had some concerns for bias.",
+        "Prediction interval crossed no effect.",
+        "Publication bias was suspected.",
+        "Subgroup analyses were exploratory.",
+        "English-language, peer-reviewed studies only."
+      ],
+      "condition": "Lower-limb injury prevention in athletes",
+      "playbook_step": "treat",
+      "bottom_line": "Across 27 RCTs, NMT was associated with fewer lower-limb injuries, but very-low-certainty evidence, heterogeneity, and possible publication bias mean the size of benefit is uncertain.",
+      "methods": {
+        "design": "Systematic review and meta-analysis of RCTs",
+        "setting": "Five databases; athletes in multiple sports and countries",
+        "participants": "Athletes across 27 RCTs",
+        "intervention": "Neuromuscular training programmes, including FIFA 11+, PEP, KIPP, and other structured, multidimensional, or sport-specific protocols",
+        "comparator": "No intervention, usual warm-up, or non-NMT protocols",
+        "follow_up": "Follow-up varied across included trials",
+        "primary_outcome": "Lower-limb injury incidence"
+      },
+      "results": [
+        {
+          "outcome": "Overall injury",
+          "timepoint": "Pooled",
+          "result": "27 RCTs; RR 0.72, 95% CI 0.64–0.82",
+          "effect": "RR 0.72 (95% CI 0.64–0.82)",
+          "meaning": "Fewer injuries overall",
+          "detail": "Random-effects meta-analysis across all NMT interventions. Heterogeneity was substantial (I2 = 74%).",
+          "verdict": "meaningful"
+        },
+        {
+          "outcome": "Prediction",
+          "timepoint": "Pooled",
+          "result": "95% prediction interval 0.40 to 1.30",
+          "effect": "0.40 to 1.30",
+          "meaning": "Future effects could be null",
+          "detail": "The interval crossed the no-effect line, so a meaningful benefit cannot be assumed in every setting.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "Trim-fill",
+          "timepoint": "Adjusted",
+          "result": "RR 0.80, 95% CI 0.71–0.91 after six imputed studies",
+          "effect": "RR 0.80 (95% CI 0.71–0.91)",
+          "meaning": "Benefit attenuated",
+          "detail": "Adjusted estimate remained statistically significant but was smaller than the main pooled estimate.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "Structured NMT",
+          "timepoint": "Pooled",
+          "result": "RR 0.68, 95% CI 0.56–0.82",
+          "effect": "RR 0.68 (95% CI 0.56–0.82)",
+          "meaning": "Fewer injuries",
+          "detail": "Structured programmes showed a favourable pooled estimate, but subgroup differences were not significant.",
+          "verdict": "meaningful"
+        }
+      ],
+      "how_to_apply": [
+        "Use structured or multidimensional NMT as part of warm-up when feasible.",
+        "Expect benefit at population level, not certainty for every team.",
+        "Treat dose signals as hypotheses, not prescriptions.",
+        "Do not choose frequency or duration from these subgroup analyses alone."
+      ],
+      "applies_to": [
+        "Athletes in team and individual sports",
+        "Football and basketball had supportive subgroup estimates",
+        "Adolescent and young adult athletes"
+      ],
+      "not_for": [
+        "Claiming an optimal dose",
+        "Older athletes as a proven responder group",
+        "Causal interpretation of subgroup differences"
+      ],
+      "appraisal": {
+        "certainty": "very low",
+        "strengths": [
+          "Protocol registered in PROSPERO",
+          "Large total sample",
+          "Only RCTs included",
+          "Formal RoB 2 and GRADE used",
+          "Sensitivity analyses were consistent"
+        ],
+        "weaknesses": [
+          "Most trials had some concerns",
+          "Substantial heterogeneity",
+          "Possible publication bias",
+          "Many subgroup tests",
+          "English-only search"
+        ],
+        "funding_conflicts": "No specific grant; authors reported no competing interests.",
+        "appraised_from": "full_text",
+        "tool": "AMSTAR 2",
+        "overall_risk_of_bias": "some concerns",
+        "domains": [
+          {
+            "domain": "Protocol registered before review",
+            "judgement": "low",
+            "reason": "Protocol was registered in PROSPERO.",
+            "support": "P17: CRD420251140979"
+          },
+          {
+            "domain": "Adequate literature search",
+            "judgement": "low",
+            "reason": "Five databases plus reference screening were used.",
+            "support": "P17-P18: five databases and reference lists"
+          },
+          {
+            "domain": "Justified exclusions",
+            "judgement": "some concerns",
+            "reason": "Counts and broad reasons were given, but no study-by-study exclusion list was reported.",
+            "support": "P41-P42: 60 full texts excluded by category only"
+          },
+          {
+            "domain": "Risk of bias assessed in included studies",
+            "judgement": "low",
+            "reason": "RoB 2 was applied to each trial result.",
+            "support": "P27-P29: RoB 2 assessment"
+          },
+          {
+            "domain": "Appropriate meta-analytic methods",
+            "judgement": "low",
+            "reason": "Random-effects models, heterogeneity, sensitivity, and bias checks were used.",
+            "support": "P33-P38: analysis plan"
+          },
+          {
+            "domain": "RoB considered when interpreting results",
+            "judgement": "low",
+            "reason": "Discussion and conclusion emphasised very low certainty and bias concerns.",
+            "support": "P103-P105 and P115-P119"
+          },
+          {
+            "domain": "Publication bias assessed",
+            "judgement": "low",
+            "reason": "Funnel plot, Egger, Begg, and trim-and-fill were reported.",
+            "support": "P38 and P101"
+          }
+        ],
+        "grade": [
+          {
+            "domain": "risk of bias",
+            "judgement": "serious",
+            "reason": "All contributing trials had at least some concerns and one was high risk."
+          },
+          {
+            "domain": "inconsistency",
+            "judgement": "serious",
+            "reason": "Heterogeneity was substantial (I2 = 74%)."
+          },
+          {
+            "domain": "indirectness",
+            "judgement": "not serious",
+            "reason": "Population, intervention, comparator, and outcome matched the question."
+          },
+          {
+            "domain": "imprecision",
+            "judgement": "not serious",
+            "reason": "CI 0.64–0.82 excluded no effect, and the pooled sample was large; heterogeneity drove uncertainty instead."
+          },
+          {
+            "domain": "publication bias",
+            "judgement": "serious",
+            "reason": "Funnel plot asymmetry, Egger p = 0.0024, and trim-and-fill attenuation suggested possible bias."
+          }
+        ],
+        "clinical_significance": [
+          "No MCID or smallest worthwhile change for injury RR was reported, so clinical importance must be inferred.",
+          "RR 0.72 suggests fewer injuries, but the 95% CI still allows a modest effect.",
+          "Prediction interval 0.40 to 1.30 means some settings may see little or no benefit.",
+          "The adjusted RR 0.80 suggests benefit may be smaller than the main estimate."
+        ],
+        "comparator_fairness": [
+          "Comparator was reasonable: usual warm-up, usual training, or non-NMT.",
+          "Contact time and expectation were not described well enough to judge equality.",
+          "This was not a sham-controlled design."
+        ],
+        "alternative_explanations": [
+          "Natural injury trends across seasons could contribute.",
+          "Regression to the mean may affect teams starting after a bad injury year.",
+          "Co-interventions and adherence likely varied across trials.",
+          "Cluster designs and baseline imbalance could influence estimates."
+        ],
+        "spin": [
+          "The abstract and conclusion matched the primary outcome.",
+          "Subgroup findings were presented as exploratory, which limits spin.",
+          "Dose signals were not framed as definitive rules in the conclusion."
+        ],
+        "fit_with_evidence": [
+          "Consistent with prior reviews cited by the authors that found NMT reduces lower-limb injury risk.",
+          "This review extends earlier work by comparing modality and dose, but those subgroup findings were not definitive.",
+          "Fits the playbook idea that NMT is useful, while exact dose remains unsettled."
+        ],
+        "external_validity": [
+          "✓ Athletes, multiple sports, real training settings",
+          "✓ Intervention resembles common warm-up prevention programmes",
+          "✗ Many trials were football-heavy",
+          "✗ Youth and team-sport data may transfer better than older or niche-sport athletes"
+        ],
+        "would_change_my_mind": [
+          "A large, well-concealed RCT with blinded outcome adjudication and low attrition",
+          "A robust review showing no benefit after restricting to low-risk trials",
+          "Clear patient-level dose-response evidence from randomised dose contrasts"
+        ],
+        "verification": {
+          "status": "disagreements",
+          "checked_by": "AI critic pass by a second model (full text); every number checked against the passages it cites; not clinician-reviewed",
+          "checked_at": "2026-11-24T21:15:44.294022+00:00",
+          "disagreements": [
+            {
+              "item": "impact line",
+              "first": "NMT probably helps prevent lower-limb injury, but the estimate is imprecise …",
+              "second": "NMT may reduce lower-limb injury risk, but very-low-certainty evidence and suspected …",
+              "why": "Very low certainty does not support “probably helps”.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.domains[2]",
+              "first": "{\"domain\": \"Justified exclusions\", \"judgement\": \"low\", \"reason\": \"Full-text exclusions were listed with …",
+              "second": "{\"domain\": \"Justified exclusions\", \"judgement\": \"some concerns\", \"reason\": \"Counts and broad reasons …",
+              "why": "AMSTAR 2 expects study-level exclusion listing, not just categories.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.overall risk of bias",
+              "first": "high",
+              "second": "some concerns",
+              "why": "Worst reported AMSTAR 2 domain is some concerns, not high.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.grade[3]",
+              "first": "{\"domain\": \"imprecision\", \"judgement\": \"serious\", \"reason\": \"The 95% CI was 0.64 to …",
+              "second": "{\"domain\": \"imprecision\", \"judgement\": \"not serious\", \"reason\": \"CI 0.64–0.82 excluded no effect, …",
+              "why": "Pooled CI was precise; prediction interval reflects inconsistency, not GRADE imprecision.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "results[2].verdict",
+              "first": "below_mcid",
+              "second": "unclear",
+              "why": "No MCID was reported, so below_mcid is unsupported.",
+              "resolved": "Second reader's version used."
+            }
+          ],
+          "external": [],
+          "external_searched": "External ratings not searched for this automated edition."
+        }
+      },
+      "patient_explanation": "These exercises may reduce the chance of lower-limb injury, but the exact size of benefit is uncertain because the studies were mixed in quality and results varied between settings.",
+      "open_questions": [
+        "Which NMT elements matter most?",
+        "What dose is best when adherence is considered?",
+        "Do effects hold in older or non-team-sport athletes?"
+      ],
+      "key_findings": [
+        "NMT reduced lower-limb injuries in pooled RCTs.",
+        "Evidence certainty was very low.",
+        "Subgroup dose findings were exploratory.",
+        "Possible publication bias could inflate benefit."
+      ],
+      "type": "study",
+      "format": 2,
+      "item_id": "2026-W48-2",
+      "read_level": "full_text",
+      "source_ids": [
+        "study-2"
+      ],
+      "full_text": {
+        "status": "read",
+        "worth_getting": false,
+        "why": "Read the full source by AI; numbers checked against it."
+      },
+      "first_published": "2026-11-17"
+    },
+    {
+      "region": "lower limb",
+      "title": "ACL rehab evidence is mostly low certainty",
+      "evidence_tag": "established",
+      "evidence_note": "Full text gives methods, review selection and main certainty ratings.",
+      "confidence": "certain",
+      "confidence_note": "Methods and main findings are explicit in the paper.",
+      "impact": "set_expectations",
+      "impact_line": "For ACL rehabilitation, most recommendations rest on low to very low certainty evidence; only a few topics reached moderate certainty.",
+      "summary": [
+        "22 systematic reviews and 142 RCTs were included.",
+        "Moderate-certainty evidence supported only four ACL rehab questions.",
+        "No evidence was found for isolated traumatic meniscal injury rehab in young adults.",
+        "Most other interventions had low to very low certainty evidence."
+      ],
+      "pico": {
+        "p": "People after ACL injury, mostly after ACL reconstruction; isolated traumatic meniscal injury evidence was sought but not found.",
+        "i": "Rehabilitation interventions such as NMES, open vs closed chain exercise, home-based vs supervised rehab, and knee bracing.",
+        "c": "Other rehab approaches or no/usual rehab as set out in the included reviews.",
+        "o": "Strength, function, pain, laxity, return to sport, and related outcomes."
+      },
+      "key_numbers": [
+        {
+          "value": "22",
+          "label": "systematic reviews"
+        },
+        {
+          "value": "142",
+          "label": "RCTs included"
+        },
+        {
+          "value": "4",
+          "label": "moderate-certainty findings"
+        }
+      ],
+      "limits": [
+        "Mostly ACLR populations, not isolated meniscal injury.",
+        "Most evidence was low or very low certainty.",
+        "Many reviews overlapped trials.",
+        "No meta-analysis was done across reviews.",
+        "Men and women were not evenly represented."
+      ],
+      "condition": "ACL injury rehabilitation",
+      "playbook_step": "assess",
+      "bottom_line": "ACL rehab evidence is mostly low certainty: NMES may improve quadriceps strength; neither open nor closed chain exercise is clearly superior; more supervised visits were not clearly better than structured home-based rehab; bracing adds no benefit; no meniscal-review evidence.",
+      "methods": {
+        "design": "Systematic review of systematic reviews with best-evidence synthesis",
+        "setting": "International literature search in MEDLINE, EMBASE, CINAHL, SPORTDiscus and Cochrane Library",
+        "participants": "22 systematic reviews; 142 primary RCTs; mostly ACL reconstruction populations",
+        "intervention": "Rehabilitation interventions after ACL or meniscal injury",
+        "comparator": "Varied by intervention and review",
+        "follow_up": "Varied across included RCTs and reviews",
+        "primary_outcome": "Symptomatic, functional, clinical, psychosocial, quality of life and reinjury outcomes"
+      },
+      "results": [
+        {
+          "outcome": "NMES",
+          "timepoint": "early postop",
+          "result": "Addition of NMES improved quadriceps strength.",
+          "effect": "Large effect size, not reported here",
+          "meaning": "Supports use after ACLR",
+          "detail": "Moderate-certainty evidence from the most recent review; other reviews found very low to low-certainty effects on function.",
+          "verdict": "descriptive"
+        },
+        {
+          "outcome": "Open vs closed",
+          "timepoint": "4 weeks to 19 months",
+          "result": "No significant between-group differences were reported.",
+          "effect": "No pooled estimate reported here",
+          "meaning": "Neither approach was superior",
+          "detail": "Three reviews found no significant differences in laxity, strength or function across follow-up; this does not prove equivalence.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "Home vs in-person rehab",
+          "timepoint": "up to 2 years",
+          "result": "In-person rehab was not clearly superior.",
+          "effect": "No pooled estimate reported here",
+          "meaning": "More visits not clearly better",
+          "detail": "Two reviews found no clear advantage for structured in-person rehabilitation; home-based programmes still included occasional supervised visits.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "Post-op bracing",
+          "timepoint": "post-ACLR",
+          "result": "Bracing provided no benefit for physical function or knee laxity.",
+          "effect": "No pooled estimate reported here",
+          "meaning": "Routine bracing is not supported",
+          "detail": "Moderate-certainty evidence from one review found no benefit for knee laxity and physical function, with low-certainty evidence also showing no effect on self-reported function or pain.",
+          "verdict": "descriptive"
+        },
+        {
+          "outcome": "Meniscal rehab",
+          "timepoint": "any",
+          "result": "No eligible systematic reviews were identified.",
+          "effect": "No review evidence identified",
+          "meaning": "Overview-level evidence gap",
+          "detail": "The overview found no eligible systematic reviews for isolated traumatic meniscal injury rehabilitation in young adults.",
+          "verdict": "descriptive"
+        }
+      ],
+      "how_to_apply": [
+        "Use this as a ceiling on confidence, not a menu of proven best treatments.",
+        "Prioritise exercise-based rehab; evidence for exact dosage and delivery is still weak.",
+        "Do not assume more supervised visits are better than structured home-based rehab.",
+        "Do not keep routine postoperative bracing just because it is traditional.",
+        "Be cautious extrapolating these findings to isolated traumatic meniscal injuries."
+      ],
+      "applies_to": [
+        "ACL reconstruction rehab.",
+        "Young adult ACL injury populations.",
+        "Settings using supervised and home-based exercise programmes."
+      ],
+      "not_for": [
+        "Isolated traumatic meniscal injury rehab in young adults.",
+        "Claims that one exact exercise dose is established.",
+        "Routine bracing as a default after ACLR."
+      ],
+      "appraisal": {
+        "certainty": "low",
+        "strengths": [
+          "Prospective registration.",
+          "Broad database search.",
+          "Dual screening and ROBIS appraisal.",
+          "Best-evidence synthesis used GRADE.",
+          "Large evidence base overall."
+        ],
+        "weaknesses": [
+          "No meta-analysis across reviews.",
+          "Many included reviews overlapped trials.",
+          "Most evidence was low certainty.",
+          "Isolated meniscal injury evidence was absent.",
+          "Limited detail on excluded studies."
+        ],
+        "funding_conflicts": "Canadian Institutes of Health Research and La Trobe University supported the work; authors reported no study role by funders. Three authors had BJSM editor roles and one was senior advisor.",
+        "appraised_from": "full_text",
+        "tool": "AMSTAR 2",
+        "overall_risk_of_bias": "high",
+        "domains": [
+          {
+            "domain": "Protocol registered before review",
+            "judgement": "low",
+            "reason": "The review was prospectively registered.",
+            "support": "Methods P20: prospectively registered in Open Science Framework."
+          },
+          {
+            "domain": "Adequate literature search",
+            "judgement": "low",
+            "reason": "The search covered five databases, used subject headings and text words, and was updated.",
+            "support": "Methods P22: searched MEDLINE, EMBASE, CINAHL, SPORTDiscus and Cochrane Library; updated in 2021."
+          },
+          {
+            "domain": "Justified exclusions",
+            "judgement": "high",
+            "reason": "Excluded studies are not listed with reasons.",
+            "support": "Not reported."
+          },
+          {
+            "domain": "Risk of bias assessed in included studies",
+            "judgement": "low",
+            "reason": "The included reviews were appraised with ROBIS and evidence certainty was graded.",
+            "support": "Methods P33-P35."
+          },
+          {
+            "domain": "Appropriate meta-analytic methods",
+            "judgement": "low",
+            "reason": "Meta-analysis was not attempted because heterogeneity prevented meaningful pooling; narrative synthesis was chosen instead.",
+            "support": "Methods P37-P38."
+          },
+          {
+            "domain": "RoB considered when interpreting results",
+            "judgement": "low",
+            "reason": "High-risk reviews were excluded from synthesis and certainty ratings incorporated risk of bias.",
+            "support": "Methods P37 and Results P132; Discussion P172."
+          },
+          {
+            "domain": "Publication bias assessed",
+            "judgement": "unclear",
+            "reason": "Not reported.",
+            "support": "Not reported."
+          }
+        ],
+        "grade": [
+          {
+            "domain": "risk of bias",
+            "judgement": "serious",
+            "reason": "Most contributing reviews and trials were low certainty, and high-risk reviews were excluded from synthesis rather than resolving the underlying bias."
+          },
+          {
+            "domain": "inconsistency",
+            "judgement": "serious",
+            "reason": "The review reports heterogeneous interventions and outcomes, with no single pooled estimate across reviews."
+          },
+          {
+            "domain": "indirectness",
+            "judgement": "serious",
+            "reason": "Most evidence came from ACL reconstruction populations, with little direct evidence for isolated meniscal injury."
+          },
+          {
+            "domain": "imprecision",
+            "judgement": "serious",
+            "reason": "The evidence base was small for many questions, with many trials under 30 participants and no CI reported across the overview."
+          },
+          {
+            "domain": "publication bias",
+            "judgement": "not applicable",
+            "reason": "A single overview cannot reliably assess publication bias for the whole evidence base."
+          }
+        ],
+        "clinical_significance": [
+          "The paper does not report MCIDs or smallest worthwhile changes, so clinical size cannot be quantified from the overview.",
+          "The clearest findings are directionally useful: NMES may help strength, bracing does not look useful, and home-based rehab may be enough.",
+          "A meaningful effect cannot be ruled out for several interventions because the review repeatedly describes low-certainty evidence.",
+          "The evidence gap for isolated meniscal injury means no clinical threshold can be applied there."
+        ],
+        "comparator_fairness": [
+          "The comparators were generally credible and active, especially for open versus closed chain and home-based versus in-person rehab.",
+          "Some comparisons still rely on variable dose and supervision, so equivalence is not proven for every programme.",
+          "This is not mainly a straw-man review."
+        ],
+        "alternative_explanations": [
+          "Natural recovery and post-surgical improvement could contribute to gains.",
+          "Regression to the mean may matter for symptoms and function.",
+          "Contextual effects and extra therapist contact may explain some between-group differences.",
+          "Co-interventions varied across trials and could have influenced results."
+        ],
+        "spin": [
+          "The abstract and conclusions are broadly matched to the primary message.",
+          "The paper correctly emphasises certainty and evidence gaps rather than overstating benefit.",
+          "It does not rely on within-group change as the main claim."
+        ],
+        "fit_with_evidence": [
+          "Matches guideline uncertainty.",
+          "Strengthens support for NMES and against routine postoperative bracing.",
+          "Highlights a clear evidence gap for isolated meniscal injury."
+        ],
+        "external_validity": [
+          "✓ Relevant to ACL rehabilitation in sports-medicine practice.",
+          "✓ Mostly young, active ACLR populations.",
+          "✗ Evidence is mainly postoperative, not all ACL injuries.",
+          "✗ Little direct evidence for isolated meniscal injury or for women specifically."
+        ],
+        "would_change_my_mind": [
+          "A large, well-reported RCT with clear outcomes and adequate follow-up.",
+          "A direct systematic review focused on isolated traumatic meniscal injury.",
+          "Consistent higher-certainty evidence showing clinically important gains for a specific rehab strategy.",
+          "Evidence that a supposedly equivalent home-based programme performs worse when supervision is truly minimal."
+        ],
+        "verification": {
+          "status": "disagreements",
+          "checked_by": "AI critic pass by a second model (full text); every number checked against the passages it cites; not clinician-reviewed",
+          "checked_at": "2026-11-24T21:15:44.294022+00:00",
+          "disagreements": [
+            {
+              "item": "bottom line",
+              "first": "ACL rehab advice should be cautious: NMES helps quadriceps strength, open …",
+              "second": "ACL rehab evidence is mostly low certainty: NMES may improve quadriceps …",
+              "why": "Avoids equivalence claims not shown by non-superiority findings.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "key findings[2]",
+              "first": "Home-based rehab can be similar to supervised rehab.",
+              "second": "More supervised visits were not clearly better than structured home-based rehab.",
+              "why": "Fixes overstated equivalence claim.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "how to apply[2]",
+              "first": "Do not assume more supervised visits are better; structured home-based rehab …",
+              "second": "Do not assume more supervised visits are better than structured home-based rehab.",
+              "why": "Keeps application aligned with non-superiority data.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "results[1]",
+              "first": "{\"outcome\": \"Open vs closed chain\", \"timepoint\": \"4 weeks to 19 months\", …",
+              "second": "{\"outcome\": \"Open vs closed\", \"timepoint\": \"4 weeks to 19 months\", \"result\": …",
+              "why": "States comparison correctly without implying equivalence.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "results[2]",
+              "first": "{\"outcome\": \"Home vs in-person rehab\", \"timepoint\": \"up to 2 years\", \"result\": …",
+              "second": "{\"outcome\": \"Home vs in-person rehab\", \"timepoint\": \"up to 2 years\", \"result\": …",
+              "why": "Corrects comparator direction and avoids equivalence wording.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "results[4]",
+              "first": "{\"outcome\": \"Meniscal rehab\", \"timepoint\": \"any\", \"result\": \"No evidence was identified for …",
+              "second": "{\"outcome\": \"Meniscal rehab\", \"timepoint\": \"any\", \"result\": \"No eligible systematic reviews were …",
+              "why": "Makes clear the gap is at overview level, not all evidence.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "Second reader's concern",
+              "first": "Not raised in the first reading",
+              "second": "Raised by the second reader",
+              "why": "Certainty table mixes many interventions rather than one primary outcome.",
+              "resolved": "left open"
+            }
+          ],
+          "external": [],
+          "external_searched": "External ratings not searched for this automated edition."
+        }
+      },
+      "patient_explanation": "For most ACL rehab questions, the research is still not strong enough to be certain. A few things look helpful or unnecessary, but many decisions still need clinical judgement and patient goals.",
+      "open_questions": [
+        "Which rehab components improve return to sport?",
+        "What is the best dose and progression of exercise?",
+        "How do findings differ for women and for isolated meniscal injury?"
+      ],
+      "key_findings": [
+        "Most ACL rehab evidence is low certainty.",
+        "NMES has the clearest strength benefit.",
+        "More supervised visits were not clearly better than structured home-based rehab.",
+        "Routine postoperative bracing has no clear benefit.",
+        "Evidence for isolated meniscal injury rehab is missing."
+      ],
+      "type": "study",
+      "format": 2,
+      "item_id": "2026-W48-3",
+      "read_level": "full_text",
+      "source_ids": [
+        "study-3"
+      ],
+      "full_text": {
+        "status": "read",
+        "worth_getting": false,
+        "why": "Read the full source by AI; numbers checked against it."
+      },
+      "first_published": "2022-06-29"
+    },
+    {
+      "region": "lumbar",
+      "title": "Psychological add-ons to physiotherapy improved pain and function",
+      "evidence_tag": "established",
+      "evidence_note": "Full-text systematic review with NMA of 97 studies and 13 136 people.",
+      "confidence": "certain",
+      "confidence_note": "Main methods and primary results were clearly reported in the article.",
+      "impact": "changes_what_i_say",
+      "impact_line": "Psychological interventions look most useful when added to physiotherapy care, not used in isolation.",
+      "summary": [
+        "97 RCTs; 13 136 people; most data came from Europe.",
+        "At post-intervention, CBT plus physiotherapy improved function; pain education plus physiotherapy also helped.",
+        "Behavioural therapy plus physiotherapy reduced pain, but some short-term findings depended on inconsistency handling.",
+        "Quality of life and safety evidence was less complete than the primary outcomes."
+      ],
+      "pico": {
+        "p": "Adults with chronic, non-specific low back pain",
+        "i": "Psychological interventions, alone or with physiotherapy care",
+        "c": "Physiotherapy care alone or other comparators",
+        "o": "Physical function, pain intensity, fear avoidance, compliance, safety"
+      },
+      "key_numbers": [
+        {
+          "value": "97",
+          "label": "unique studies"
+        },
+        {
+          "value": "13 136",
+          "label": "people included"
+        },
+        {
+          "value": "1.01",
+          "label": "CBT+physio function SMD"
+        },
+        {
+          "value": "0.91",
+          "label": "Pain education+physio pain SMD"
+        }
+      ],
+      "limits": [
+        "Primary results were based on network meta-analysis, not single direct comparisons.",
+        "Many studies had some concerns for bias, mainly outcome measurement and reporting.",
+        "Long-term data were sparse for several interventions.",
+        "Health-related quality of life and safety were summarised descriptively.",
+        "Age and sex differed across some comparisons, and socioeconomic reporting was often poor."
+      ],
+      "condition": "Chronic, non-specific low back pain",
+      "playbook_step": "treat",
+      "bottom_line": "For chronic non-specific low back pain, the best signal is that psychological care helps most when added to physiotherapy care. Benefits were less certain later, and the review notes bias and inconsistency in parts of the network.",
+      "methods": {
+        "design": "Systematic review with network meta-analysis",
+        "setting": "Published RCTs from multiple countries; most studies were in Europe",
+        "participants": "97 randomised studies; adults with chronic, non-specific low back pain",
+        "intervention": "Psychological interventions alone or with co-interventions",
+        "comparator": "Any comparison interventions; physiotherapy care was the reference node",
+        "follow_up": "Post-intervention, short term, mid-term, long term",
+        "primary_outcome": "Physical function and pain intensity"
+      },
+      "results": [
+        {
+          "outcome": "Function",
+          "timepoint": "post-intervention",
+          "result": "CBT plus physiotherapy beat physiotherapy alone",
+          "effect": "SMD 1.01 (95% CI 0.58 to 1.44)",
+          "meaning": "Clinically important",
+          "detail": "Moderate quality evidence; paper states this was equivalent to 19.6 points improvement on a 0 to 100 scale.",
+          "verdict": "meaningful"
+        },
+        {
+          "outcome": "Pain",
+          "timepoint": "post-intervention",
+          "result": "Behavioural therapy, CBT, and pain education plus physiotherapy reduced pain",
+          "effect": "SMD 1.08; 0.92; 0.91",
+          "meaning": "Likely clinically important",
+          "detail": "Effects versus physiotherapy alone were 1.08 (0.22 to 1.94), 0.92 (0.43 to 1.42), and 0.91 (0.37 to 1.45); all were reported as large and clinically important.",
+          "verdict": "meaningful"
+        },
+        {
+          "outcome": "Function",
+          "timepoint": "short term",
+          "result": "Main analysis favoured CBT plus physiotherapy",
+          "effect": "SMD 0.60 (95% CI 0.20 to 1.00)",
+          "meaning": "Uncertain after sensitivity",
+          "detail": "Main NMA showed a moderate, clinically important effect versus physiotherapy alone, but inconsistency-resolving sensitivity analysis reduced it to 0.31 (0.01 to 0.61).",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "Fear avoidance",
+          "timepoint": "post-intervention",
+          "result": "CBT plus physiotherapy reduced fear avoidance",
+          "effect": "SMD 1.77 (95% CI 0.65 to 2.90)",
+          "meaning": "Clinically important",
+          "detail": "Moderate quality evidence; paper states equivalent to 47.4 points improvement on a 0 to 100 scale.",
+          "verdict": "meaningful"
+        }
+      ],
+      "how_to_apply": [
+        "Consider pairing psychological strategies with physiotherapy care rather than replacing it.",
+        "CBT appears strongest for function and fear avoidance at treatment end.",
+        "Behavioural therapy appears strongest for pain intensity.",
+        "Pain education may be useful when the main goal is function.",
+        "Expect smaller or less certain gains at longer follow-up.",
+        "Interpret rankings cautiously because some comparisons became inconsistent in sensitivity analyses."
+      ],
+      "applies_to": [
+        "Adults with chronic, non-specific low back pain",
+        "Outpatient rehabilitation settings",
+        "Programs delivered with physiotherapy care"
+      ],
+      "not_for": [
+        "Acute or specific low back pain",
+        "People with serious spinal pathology",
+        "Claims about one universal best psychological intervention"
+      ],
+      "appraisal": {
+        "certainty": "moderate",
+        "strengths": [
+          "Protocol registered.",
+          "Large search across major databases.",
+          "Independent screening and extraction.",
+          "RoB 2 and CINeMA used."
+        ],
+        "weaknesses": [
+          "No excluded-study list in the text supplied.",
+          "Most included studies had some risk-of-bias concerns.",
+          "Some outcome networks were inconsistent.",
+          "Long-term evidence was sparse.",
+          "Quality of life and safety could not be meta-analysed."
+        ],
+        "funding_conflicts": "No specific grant. Authors reported no relevant financial conflicts.",
+        "appraised_from": "full_text",
+        "tool": "AMSTAR 2",
+        "overall_risk_of_bias": "high",
+        "domains": [
+          {
+            "domain": "Protocol registered before review",
+            "judgement": "low",
+            "reason": "Protocol was registered on PROSPERO before completion.",
+            "support": "P22: protocol registered; BMJ Open protocol published."
+          },
+          {
+            "domain": "Adequate literature search",
+            "judgement": "low",
+            "reason": "Major databases, reference lists, and an update search were used.",
+            "support": "P24: databases searched to 31 Jan 2021 and reference lists checked."
+          },
+          {
+            "domain": "Justified exclusions",
+            "judgement": "unclear",
+            "reason": "Not reported in the article text supplied.",
+            "support": "Not reported"
+          },
+          {
+            "domain": "Risk of bias assessed in included studies",
+            "judgement": "low",
+            "reason": "Two reviewers assessed RoB 2 for relevant outcomes.",
+            "support": "P54-P55: independent RoB 2 assessment."
+          },
+          {
+            "domain": "Appropriate meta-analytic methods",
+            "judgement": "low",
+            "reason": "Random-effects NMA with prespecified nodes and 95% CIs was used.",
+            "support": "P82-P86: random effects NMA and SMDs."
+          },
+          {
+            "domain": "RoB considered when interpreting results",
+            "judgement": "low",
+            "reason": "Sensitivity analyses excluded high-risk studies and the discussion notes bias concerns.",
+            "support": "P105, P357-P359: sensitivity analyses and bias caveat."
+          },
+          {
+            "domain": "Publication bias assessed",
+            "judgement": "low",
+            "reason": "Comparison-adjusted funnel plots and meta-regression were used for small-study effects.",
+            "support": "P102-P103, P272, P289, P300"
+          }
+        ],
+        "grade": [
+          {
+            "domain": "risk of bias",
+            "judgement": "serious",
+            "reason": "Most included studies had some concerns, mainly outcome measurement and selective reporting."
+          },
+          {
+            "domain": "inconsistency",
+            "judgement": "not serious",
+            "reason": "Post-intervention physical function did not show inconsistency."
+          },
+          {
+            "domain": "indirectness",
+            "judgement": "not serious",
+            "reason": "Adults with chronic non-specific low back pain and physiotherapy care match the target condition well."
+          },
+          {
+            "domain": "imprecision",
+            "judgement": "not serious",
+            "reason": "The 95% CI stayed above the paper’s clinical threshold."
+          },
+          {
+            "domain": "publication bias",
+            "judgement": "not serious",
+            "reason": "Small-study effects were not suggested by funnel plots or meta-regression."
+          }
+        ],
+        "clinical_significance": [
+          "The review prespecified a clinically effective threshold for function, and CBT plus physiotherapy exceeded it at post-intervention.",
+          "Pain education plus physiotherapy also exceeded that post-intervention threshold for function.",
+          "The CBT plus physiotherapy confidence interval stayed above the threshold, so a worthwhile function effect is likely.",
+          "No NNT can be derived from the reported continuous outcomes."
+        ],
+        "comparator_fairness": [
+          "Physiotherapy care was a credible comparator and often included exercise.",
+          "It was not a placebo or waitlist straw man.",
+          "Dose and co-interventions varied across comparison nodes, so some contrasts were heterogeneous."
+        ],
+        "alternative_explanations": [
+          "Natural history is less likely to explain all effects in chronic pain, but regression to the mean and contextual effects could contribute.",
+          "Differential co-interventions and varying physiotherapy content could inflate some contrasts.",
+          "Some short-term findings were sensitive to inconsistency handling.",
+          "Baseline imbalance cannot be ruled out from the review text alone."
+        ],
+        "spin": [
+          "Conclusions overstate fear-avoidance durability; pain education was significant only to short term.",
+          "Safety claims are stronger than the sparse, inconsistently reported adverse-event data.",
+          "Ranking language can overstate certainty when nodes were sparse or sensitivity-dependent."
+        ],
+        "fit_with_evidence": [
+          "Broadly extends the 2010 Cochrane review by separating psychological approaches and adding newer interventions.",
+          "It aligns with guideline themes that chronic low back pain should be managed with multimodal care.",
+          "The review supports the Atlas playbook emphasis on biopsychosocial assessment and active care."
+        ],
+        "external_validity": [
+          "✓ Chronic low back pain population is close to typical private sports-physio caseload.",
+          "✓ Outpatient rehabilitation is relevant to practice.",
+          "✗ Most studies were European, not Australian.",
+          "✗ The node of physiotherapy care often bundled exercise with other treatments, so exact transfer to local protocols is imperfect."
+        ],
+        "would_change_my_mind": [
+          "A large, well-conducted Australian trial with sham-equivalent control and long follow-up would help.",
+          "I would change my mind if direct comparisons showed no added benefit over matched physiotherapy care.",
+          "More consistent long-term data with low risk of bias would strengthen confidence."
+        ],
+        "verification": {
+          "status": "disagreements",
+          "checked_by": "AI critic pass by a second model (full text); every number checked against the passages it cites; not clinician-reviewed",
+          "checked_at": "2026-11-24T21:15:44.294022+00:00",
+          "disagreements": [
+            {
+              "item": "results[2]",
+              "first": "{\"outcome\": \"Function\", \"timepoint\": \"short term\", \"result\": \"CBT plus physiotherapy still helped, …",
+              "second": "{\"outcome\": \"Function\", \"timepoint\": \"short term\", \"result\": \"Main analysis favoured CBT plus …",
+              "why": "Sensitivity analysis materially weakened this result.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "limits[4]",
+              "first": "Comparator care often included exercise, so the contrast was not a …",
+              "second": "Age and sex differed across some comparisons, and socioeconomic reporting was …",
+              "why": "Adds visible across-study imbalances and missing effect modifiers.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.clinical significance",
+              "first": "[\"The paper’s threshold for function was SMD 0.50; CBT plus physiotherapy …",
+              "second": "[\"The review prespecified a clinically effective threshold for function, and CBT …",
+              "why": "Fixes unsupported number while preserving the MCID judgement.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.spin",
+              "first": "[\"The abstract and conclusions broadly match the primary outcomes.\", \"The discussion …",
+              "second": "[\"Conclusions overstate fear-avoidance durability; pain education was significant only to short …",
+              "why": "Authors’ conclusions go beyond the durability and safety data.",
+              "resolved": "Second reader's version used."
+            }
+          ],
+          "external": [],
+          "external_searched": "External ratings not searched for this automated edition."
+        }
+      },
+      "patient_explanation": "Adding psychological strategies to exercise-based care may help some people with long-lasting low back pain feel and function better. The size of benefit varies by approach, and the best results were usually seen when psychology was combined with physiotherapy care.",
+      "open_questions": [
+        "Which psychological approach gives the best long-term benefit?",
+        "Can the effects be reproduced in Australian primary care?",
+        "Which components of physiotherapy care matter most in the combined node?"
+      ],
+      "key_findings": [
+        "CBT plus physiotherapy had the clearest function benefit at treatment end.",
+        "Behavioural therapy plus physiotherapy had the clearest pain benefit.",
+        "Pain education plus physiotherapy was also helpful for function.",
+        "Many included studies still had some risk-of-bias concerns."
+      ],
+      "type": "study",
+      "format": 2,
+      "item_id": "2026-W48-4",
+      "read_level": "full_text",
+      "source_ids": [
+        "study-4"
+      ],
+      "full_text": {
+        "status": "read",
+        "worth_getting": false,
+        "why": "Read the full source by AI; numbers checked against it."
+      },
+      "first_published": "2022-03-30"
+    }
+  ],
+  "on_the_radar": [],
+  "filtered_out": [],
+  "sources": [
+    {
+      "id": "study-1",
+      "citation": "Kim Y, Park YC, Seo BK, Kim J, Lee T, Jeon SR, Kim Y, Hong Y, Kim E, Yang GY, Baek YH. Quantitative evaluation of muscle relaxation efficacy of moving cupping therapy for chronic low back pain by shear wave elastography: A randomized controlled trial. Medicine 2026.",
+      "verified": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43024291/",
+      "doi": "10.1097/md.0000000000051486",
+      "pmid": "43024291"
+    },
+    {
+      "id": "study-2",
+      "citation": "Gu J, Hu Z, Chen S, Lu Z, Zhang R. Comparative Effects of Different Neuromuscular Training Modalities and Doses on Lower-Limb Injury Prevention in Athletes: A Systematic Review and Meta-analysis. Sports medicine - open 2026.",
+      "verified": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43049859/",
+      "doi": "10.1186/s40798-026-01142-6",
+      "pmid": "43049859"
+    },
+    {
+      "id": "study-3",
+      "citation": "Culvenor AG, Girdwood MA, Juhl CB, Patterson BE, Haberfield MJ, Holm PM, Bricca A, Whittaker JL, Roos EM, Crossley KM. Rehabilitation after anterior cruciate ligament and meniscal injuries: a best-evidence synthesis of systematic reviews for the OPTIKNEE consensus. British journal of sports medicine 2022.",
+      "verified": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35768181/",
+      "doi": "10.1136/bjsports-2022-105495",
+      "pmid": "35768181"
+    },
+    {
+      "id": "study-4",
+      "citation": "Ho EK, Chen L, Simic M, Ashton-James CE, Comachio J, Wang DXM, Hayden JA, Ferreira ML, Ferreira PH. Psychological interventions for chronic, non-specific low back pain: systematic review with network meta-analysis. BMJ (Clinical research ed.) 2022.",
+      "verified": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35354560/",
+      "doi": "10.1136/bmj-2021-067718",
+      "pmid": "35354560"
+    }
+  ]
+}
