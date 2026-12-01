@@ -1,0 +1,1300 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-W49",
+  "published_at": "2026-12-01T22:10:33.406657+00:00",
+  "verdict": "4 full-text studies: AI-appraised, then checked by a second AI model and by code against the source. AI-checked, not clinician-reviewed. Treat judgements as a first draft.",
+  "quiet_week": false,
+  "items": [
+    {
+      "region": "lower limb",
+      "title": "Brace-free ACL rehab matched brace-based outcomes",
+      "evidence_tag": "established",
+      "evidence_note": "Challenge pick: chosen to test usual physio practice. Long-term follow-up of a randomised trial after ACL reconstruction.",
+      "confidence": "certain",
+      "confidence_note": "Clear report of design, follow-up, and main findings.",
+      "impact": "set_expectations",
+      "impact_line": "Long-term after ACL reconstruction, brace-free rehab looked similar to brace-based rehab for final knee function, with no clear reinjury advantage for bracing.",
+      "summary": [
+        "97 of 139 randomised patients were analysed at long-term follow-up.",
+        "Final subjective knee function and quality of life were similar between groups.",
+        "IKDC changed more favourably over time in the brace-free group.",
+        "No clear difference was seen for rerupture or revision surgery."
+      ],
+      "pico": {
+        "p": "Adults after isolated ACL reconstruction with hamstring autograft",
+        "i": "Brace-free postoperative rehabilitation",
+        "c": "Brace-based rehabilitation",
+        "o": "Patient-reported knee function and late complications"
+      },
+      "key_numbers": [
+        {
+          "value": "139",
+          "label": "Randomised"
+        },
+        {
+          "value": "97",
+          "label": "Analysed"
+        },
+        {
+          "value": "5.2",
+          "label": "Years follow-up"
+        }
+      ],
+      "limits": [
+        "Single-centre follow-up of the original trial.",
+        "42 of 139 randomised patients were not included at long-term follow-up.",
+        "No objective laxity or strength testing at follow-up.",
+        "No effect sizes or confidence intervals were reported in the text provided."
+      ],
+      "condition": "Post-ACL reconstruction rehabilitation",
+      "playbook_step": "treat",
+      "bottom_line": "For uncomplicated isolated ACL reconstruction with hamstring autograft, this long-term follow-up does not show a clear final advantage for routine postoperative bracing. It suggests brace-free rehab is a reasonable option when the surgical and rehabilitation protocol is otherwise standard.",
+      "methods": {
+        "design": "Prospective single-centre randomised controlled trial; long-term follow-up",
+        "setting": "One centre",
+        "participants": "Adults randomised after isolated unilateral ACL reconstruction with ipsilateral semitendinosus autograft",
+        "intervention": "Brace-free rehabilitation",
+        "comparator": "Brace-based rehabilitation",
+        "follow_up": "Mean 5.2 ± 1.0 years",
+        "primary_outcome": "Patient-reported knee function"
+      },
+      "results": [
+        {
+          "outcome": "IKDC",
+          "timepoint": "Long-term",
+          "result": "No significant between-group difference at final follow-up",
+          "meaning": "No clear final advantage",
+          "detail": "The paper reports no statistically significant difference in subjective knee function or health-related quality of life at final follow-up. It also reports a significant group-by-time interaction for IKDC favouring brace-free change over time.",
+          "verdict": "unclear"
+        }
+      ],
+      "how_to_apply": [
+        "Use this only for uncomplicated isolated ACL reconstruction with hamstring autograft.",
+        "Do not expect routine bracing to improve final patient-reported outcome.",
+        "If you brace, treat it as a protocol choice rather than a proven long-term benefit.",
+        "Keep rehabilitation otherwise standard and progressive."
+      ],
+      "applies_to": [
+        "Isolated ACL reconstruction",
+        "Hamstring tendon autograft",
+        "Adults"
+      ],
+      "not_for": [
+        "Complex multiligament injury",
+        "Modified meniscal rehabilitation",
+        "Other graft types"
+      ],
+      "appraisal": {
+        "certainty": "low",
+        "strengths": [
+          "Randomised design",
+          "Long follow-up",
+          "Standardised rehab",
+          "Validated patient-reported outcomes"
+        ],
+        "weaknesses": [
+          "Attrition",
+          "Single-centre sample",
+          "No objective long-term testing",
+          "Primary comparison lacks effect sizes"
+        ],
+        "funding_conflicts": "Open Access funding enabled and organised by Projekt DEAL; authors reported no competing interests.",
+        "appraised_from": "full_text",
+        "tool": "RoB 2",
+        "overall_risk_of_bias": "high",
+        "domains": [
+          {
+            "domain": "Randomisation process",
+            "judgement": "some concerns",
+            "reason": "Computer-generated randomisation was used, but allocation concealment was not reported.",
+            "support": "Methods P16, Results P44"
+          },
+          {
+            "domain": "Deviations from intended interventions",
+            "judgement": "some concerns",
+            "reason": "The brace assignment was obvious, and blinding was not reported; co-interventions were standardised.",
+            "support": "Methods P23-P28"
+          },
+          {
+            "domain": "Missing outcome data",
+            "judgement": "high",
+            "reason": "Only 97 of 139 randomised patients were included, with 84 completing questionnaires.",
+            "support": "Results P42-P43"
+          },
+          {
+            "domain": "Measurement of the outcome",
+            "judgement": "some concerns",
+            "reason": "Main outcomes were self-reported and participants knew their allocation.",
+            "support": "Methods P17, P30; Results P48-P49"
+          },
+          {
+            "domain": "Selection of the reported result",
+            "judgement": "unclear",
+            "reason": "Preregistration and a full statistical analysis plan were not reported.",
+            "support": "Methods P33-P38; not reported elsewhere"
+          }
+        ],
+        "grade": [
+          {
+            "domain": "risk of bias",
+            "judgement": "serious",
+            "reason": "Attrition and unblinded self-report weaken confidence in the main outcome."
+          },
+          {
+            "domain": "inconsistency",
+            "judgement": "not applicable",
+            "reason": "Single study."
+          },
+          {
+            "domain": "indirectness",
+            "judgement": "not serious",
+            "reason": "Population, intervention, comparator and outcome match the question closely."
+          },
+          {
+            "domain": "imprecision",
+            "judgement": "serious",
+            "reason": "No effect sizes or 95% CIs were reported in the provided text, so precision cannot be judged well."
+          },
+          {
+            "domain": "publication bias",
+            "judgement": "not applicable",
+            "reason": "Single study."
+          }
+        ],
+        "clinical_significance": [
+          "No MCID or smallest worthwhile change was reported for the outcomes in the text provided.",
+          "The final between-group result is described as not significant, but a clinically important difference cannot be ruled out from the supplied text.",
+          "The group-by-time IKDC interaction is statistically significant, yet the authors say the absolute change was small.",
+          "No NNT can be derived from the reported data."
+        ],
+        "comparator_fairness": [
+          "The comparator was credible and dose-matched: both groups had the same rehabilitation protocol.",
+          "Brace exposure was the only planned difference.",
+          "Expectation effects remain possible because the intervention could not be blinded."
+        ],
+        "alternative_explanations": [
+          "Natural recovery over time may explain much of the final similarity.",
+          "Regression to the mean could contribute to score changes over time.",
+          "Differential loss to follow-up may have affected the observed trajectory.",
+          "Placebo or expectation effects could influence self-reported outcomes."
+        ],
+        "spin": [
+          "Authors infer equivalent long-term outcomes from non-significant between-group differences.",
+          "They also argue no complication increase despite limited power and no CIs.",
+          "The discussion emphasises IKDC trajectory despite similar final scores."
+        ],
+        "fit_with_evidence": [
+          "The authors say the findings are consistent with prior randomised trials and systematic reviews questioning routine bracing after uncomplicated ACL reconstruction.",
+          "This extends earlier short-term evidence to longer follow-up.",
+          "It fits a playbook stance that routine bracing is not clearly supported for uncomplicated cases."
+        ],
+        "external_validity": [
+          "✓ Isolated ACL reconstruction with hamstring autograft",
+          "✓ Standardised postoperative physiotherapy",
+          "✗ Single-centre German cohort",
+          "✗ Not obviously a sports-heavy Australian private caseload sample"
+        ],
+        "would_change_my_mind": [
+          "A larger multicentre trial with blinded outcome assessment and clearer precision showing a meaningful long-term benefit for bracing.",
+          "Consistent patient-centred benefit across final function, reinjury, and return-to-sport outcomes."
+        ],
+        "verification": {
+          "status": "disagreements",
+          "checked_by": "AI critic pass by a second model (full text); every number checked against the passages it cites; not clinician-reviewed",
+          "checked_at": "2026-12-01T22:10:33.406657+00:00",
+          "disagreements": [
+            {
+              "item": "limits[1]",
+              "first": "About 30% were not included in the long-term analysis.",
+              "second": "42 of 139 randomised patients were not included at long-term follow-up.",
+              "why": "Use reported counts, not a derived percentage.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.domains[0].judgement",
+              "first": "low",
+              "second": "some concerns",
+              "why": "Allocation concealment was not reported.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.domains[0].reason",
+              "first": "Computer-generated 1:1 randomisation was used and baseline characteristics were balanced.",
+              "second": "Computer-generated randomisation was used, but allocation concealment was not reported.",
+              "why": "Reason should match reported methods only.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.domains[4].judgement",
+              "first": "some concerns",
+              "second": "unclear",
+              "why": "Prespecification details were not reported.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.domains[4].reason",
+              "first": "The analysis plan is described, but preregistration and a full statistical …",
+              "second": "Preregistration and a full statistical analysis plan were not reported.",
+              "why": "Silent reporting should not be judged positively.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "results[0].meaning",
+              "first": "Final knee function was similar",
+              "second": "No clear final advantage",
+              "why": "Non-significant final comparison does not prove sameness.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "results[0].verdict",
+              "first": "no_difference",
+              "second": "unclear",
+              "why": "No between-group CI or effect size was reported.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.spin",
+              "first": "[\"The abstracted conclusions match the final no-difference result.\", \"The discussion gives …",
+              "second": "[\"Authors infer equivalent long-term outcomes from non-significant between-group differences.\", \"They also …",
+              "why": "Conclusions overreach the reported superiority data.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "Second reader's concern",
+              "first": "Not raised in the first reading",
+              "second": "Raised by the second reader",
+              "why": "The discussion says >85% follow-up, but results report 97/139 included.",
+              "resolved": "left open"
+            },
+            {
+              "item": "Second reader's concern",
+              "first": "Not raised in the first reading",
+              "second": "Raised by the second reader",
+              "why": "Exact long-term PROM and complication numbers were not available in the text provided.",
+              "resolved": "left open"
+            },
+            {
+              "item": "Automated check",
+              "first": "unsupported number",
+              "second": "card.limits",
+              "why": "Numbers not found in the passages the card cites. Check each against the paper.",
+              "resolved": "left open"
+            }
+          ],
+          "external": [],
+          "external_searched": "External ratings not searched for this automated edition."
+        }
+      },
+      "patient_explanation": "After ACL reconstruction, using a brace did not clearly improve knee function or reduce later problems at long-term follow-up. People without a brace did just as well overall.",
+      "open_questions": [
+        "Would a larger trial with better follow-up change the IKDC trajectory?",
+        "Do some subgroups benefit from bracing more than others?",
+        "Would objective testing show differences that self-report missed?"
+      ],
+      "key_findings": [
+        "97 patients were followed at long-term follow-up.",
+        "Final outcomes were similar with or without a brace.",
+        "Brace-free rehab had a better IKDC trajectory over time."
+      ],
+      "type": "study",
+      "format": 2,
+      "item_id": "2026-W49-1",
+      "read_level": "full_text",
+      "source_ids": [
+        "study-1"
+      ],
+      "full_text": {
+        "status": "read",
+        "worth_getting": false,
+        "why": "Read the full source by AI; numbers checked against it."
+      },
+      "first_published": "2026-11-15"
+    },
+    {
+      "region": "lumbar",
+      "title": "Brief video improved back beliefs, not lifting",
+      "evidence_tag": "emerging",
+      "evidence_note": "Challenge pick: chosen to test usual physio practice. Single exploratory RCT in healthy office workers; immediate post-only outcomes.",
+      "confidence": "certain",
+      "confidence_note": "All key trial details and results were reported in the full text.",
+      "impact": "set_expectations",
+      "impact_line": "A 3-minute belief-focused video improved back beliefs immediately, but showed no significant intervention-specific effect on lifting behaviour.",
+      "summary": [
+        "50 healthy office workers were randomised 1:1 and all completed the study.",
+        "Back beliefs improved more after the belief-focused video than after the anatomy video.",
+        "Lifting strategy and lumbar motion did not show intervention-specific change.",
+        "Results are immediate and exploratory, so they mainly set expectations."
+      ],
+      "pico": {
+        "p": "Healthy office workers without recent or chronic back pain",
+        "i": "3-minute evidence-based, belief-focused educational video",
+        "c": "2-minute structure-focused anatomy video",
+        "o": "Back beliefs and lifting behaviour immediately after viewing"
+      },
+      "key_numbers": [
+        {
+          "value": "50",
+          "label": "Total participants"
+        },
+        {
+          "value": "25/25",
+          "label": "Group split"
+        },
+        {
+          "value": "3 min",
+          "label": "Experimental video"
+        },
+        {
+          "value": "6.12",
+          "label": "Back-PAQ10 reduction"
+        }
+      ],
+      "limits": [
+        "Healthy workers, not people with back pain.",
+        "Immediate effects only; no follow-up.",
+        "No powered sample size calculation.",
+        "Small baseline differences in age, flexibility, and sex mix could still matter.",
+        "No between-group effect size or confidence interval was reported for the main outcome."
+      ],
+      "condition": "Low back pain prevention beliefs",
+      "playbook_step": "educate",
+      "bottom_line": "In healthy office workers, a brief belief-focused video improved Back-PAQ10 more than an anatomy video immediately after viewing, but showed no significant group-specific change in lumbar motion or lifting strategy.",
+      "methods": {
+        "design": "Assessor-blind, two-arm parallel randomised controlled trial",
+        "setting": "Swiss company workplace",
+        "participants": "50 German-speaking office workers aged 18 to 65 years, pain free in the last 3 months",
+        "intervention": "Approximately 3-minute evidence-based video on back beliefs and low back pain prevention",
+        "comparator": "Approximately 2-minute video on general back anatomy",
+        "follow_up": "Immediate post-intervention",
+        "primary_outcome": "Back-PAQ10, lumbar curvature range of motion, and Stoop-Squat Index were measured before and immediately after the intervention."
+      },
+      "results": [
+        {
+          "outcome": "Back beliefs",
+          "timepoint": "Immediate post",
+          "result": "Back-PAQ10 fell more in the experimental group than the control group",
+          "meaning": "Beliefs improved more with the belief-focused video",
+          "detail": "Experimental change was Δ = 6.12 and control change was Δ = 0.88; the group-by-time interaction was significant.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "Lumbar motion",
+          "timepoint": "Immediate post",
+          "result": "No significant group-by-time interaction for lumbar motion",
+          "meaning": "No clear between-group effect",
+          "detail": "Group × time was not significant (p = 0.604); lumbar curvature RoM decreased within both groups from pre to post.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "Lifting strategy",
+          "timepoint": "Immediate post",
+          "result": "No significant group-by-time interaction for lifting strategy",
+          "meaning": "No clear between-group effect",
+          "detail": "Group × time was not significant (p = 0.935); only the control group showed a within-group Stoop-Squat Index decrease.",
+          "verdict": "unclear"
+        }
+      ],
+      "how_to_apply": [
+        "Use as a brief beliefs intervention, not a behaviour-change programme.",
+        "Do not expect a single exposure to change lifting mechanics.",
+        "If targeting lifting behaviour, add practice, feedback, or graded exposure.",
+        "Results apply best to pain-free office workers in a workplace setting."
+      ],
+      "applies_to": [
+        "Pain-free office workers.",
+        "Brief education about back beliefs.",
+        "Immediate belief change."
+      ],
+      "not_for": [
+        "People with current low back pain.",
+        "Claims about long-term behaviour change.",
+        "Standalone lifting retraining."
+      ],
+      "appraisal": {
+        "certainty": "very low",
+        "strengths": [
+          "Randomised design",
+          "Assessor blinded",
+          "Complete follow-up",
+          "Baseline groups similar",
+          "Prospective registration"
+        ],
+        "weaknesses": [
+          "Exploratory sample",
+          "No formal power calculation",
+          "Immediate reassessment only",
+          "Participant blinding incomplete",
+          "Primary outcome self-reported"
+        ],
+        "funding_conflicts": "Authors reported no funding; one author helped develop the experimental video.",
+        "appraised_from": "full_text",
+        "tool": "RoB 2",
+        "overall_risk_of_bias": "some concerns",
+        "domains": [
+          {
+            "domain": "Randomisation process",
+            "judgement": "some concerns",
+            "reason": "Sealed envelopes were used, but sequence generation and envelope safeguards were not fully described.",
+            "support": "Methods P20: sealed envelopes; sequence details not reported."
+          },
+          {
+            "domain": "Deviations from intended interventions",
+            "judgement": "some concerns",
+            "reason": "Participants could not be fully blinded, so post-allocation awareness may have influenced responses.",
+            "support": "Methods p.15 and p.26, P29"
+          },
+          {
+            "domain": "Missing outcome data",
+            "judgement": "low",
+            "reason": "All 50 participants completed the study and there were no missing data.",
+            "support": "Results p.63"
+          },
+          {
+            "domain": "Measurement of the outcome",
+            "judgement": "some concerns",
+            "reason": "Back beliefs were self-reported, and participant blinding was incomplete.",
+            "support": "Methods p.15 and p.36-P38"
+          },
+          {
+            "domain": "Selection of the reported result",
+            "judgement": "some concerns",
+            "reason": "Trial was registered, but no primary outcome or analysis plan was reported in the paper.",
+            "support": "Methods P16, P50-P55: registered; no primary outcome/SAP reported."
+          }
+        ],
+        "grade": [
+          {
+            "domain": "risk of bias",
+            "judgement": "serious",
+            "reason": "Self-reported primary outcome with incomplete participant blinding leaves some concern for bias."
+          },
+          {
+            "domain": "inconsistency",
+            "judgement": "not applicable",
+            "reason": "Single trial."
+          },
+          {
+            "domain": "indirectness",
+            "judgement": "serious",
+            "reason": "Healthy office workers and immediate post-only testing limit direct use for people seeking clinical back-pain care."
+          },
+          {
+            "domain": "imprecision",
+            "judgement": "serious",
+            "reason": "No confidence interval for the main effect was reported, and the study was small and exploratory."
+          },
+          {
+            "domain": "publication bias",
+            "judgement": "not applicable",
+            "reason": "Single trial."
+          }
+        ],
+        "clinical_significance": [
+          "No MCID or smallest worthwhile change for Back-PAQ10 was reported, so clinical importance cannot be judged from the paper.",
+          "The result may be statistically reliable, but the size needed to matter in practice is not given.",
+          "No NNT can be derived from the reported data."
+        ],
+        "comparator_fairness": [
+          "Reasonably matched for attention and video exposure.",
+          "Control was an anatomy video, not a no-treatment wait list.",
+          "Expectation match was incomplete because the educational content differed."
+        ],
+        "alternative_explanations": [
+          "Natural short-term response to being tested could explain some change.",
+          "A repeated-measures or learning effect could have influenced behaviour.",
+          "Contextual effects from viewing any video may have contributed.",
+          "Differential attrition does not appear to explain the result because there was no loss to follow-up."
+        ],
+        "spin": [
+          "The abstract and conclusion match the primary finding: beliefs improved, behaviour did not.",
+          "The discussion stays mostly aligned with the reported outcomes.",
+          "Main claims do not overstate behavioural change."
+        ],
+        "fit_with_evidence": [
+          "Consistent with the broader view that education can shift beliefs more readily than movement behaviour.",
+          "The paper itself cites a systematic review showing advice and education produce small short-term benefits for spinal pain.",
+          "External evidence was not separately searched for this appraisal."
+        ],
+        "external_validity": [
+          "Reasonable for a workplace or prevention setting with educated adults.",
+          "Less transferable to patients with current low back pain or manual workers.",
+          "The intervention is brief and feasible, but the sample was narrow and healthy."
+        ],
+        "would_change_my_mind": [
+          "A larger trial with follow-up showing durable belief change and measurable behaviour change.",
+          "A similar effect in people with current low back pain or manual work demands.",
+          "A report with a clear between-group effect size and confidence interval for the primary outcome."
+        ],
+        "verification": {
+          "status": "disagreements",
+          "checked_by": "AI critic pass by a second model (full text); every number checked against the passages it cites; not clinician-reviewed",
+          "checked_at": "2026-12-01T22:10:33.406657+00:00",
+          "disagreements": [
+            {
+              "item": "impact line",
+              "first": "A 3-minute belief-focused video may shift back beliefs quickly, but it …",
+              "second": "A 3-minute belief-focused video improved back beliefs immediately, but showed no …",
+              "why": "Avoids overstating a non-significant superiority test.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "bottom line",
+              "first": "For healthy office workers, a short belief-focused video reduced unhelpful back …",
+              "second": "In healthy office workers, a brief belief-focused video improved Back-PAQ10 more …",
+              "why": "Avoids implying proof of no effect.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "methods.primary outcome",
+              "first": "Back-PAQ10 total score; lumbar curvature range of motion and Stoop-Squat Index …",
+              "second": "Back-PAQ10, lumbar curvature range of motion, and Stoop-Squat Index were measured …",
+              "why": "Paper did not specify primary versus secondary outcomes.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "results[1]",
+              "first": "{\"outcome\": \"Lumbar motion\", \"timepoint\": \"Immediate post\", \"result\": \"No intervention-specific change in …",
+              "second": "{\"outcome\": \"Lumbar motion\", \"timepoint\": \"Immediate post\", \"result\": \"No significant group-by-time interaction …",
+              "why": "Non-significant interaction is not evidence of no difference.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "results[2]",
+              "first": "{\"outcome\": \"Lifting strategy\", \"timepoint\": \"Immediate post\", \"result\": \"No intervention-specific change in …",
+              "second": "{\"outcome\": \"Lifting strategy\", \"timepoint\": \"Immediate post\", \"result\": \"No significant group-by-time interaction …",
+              "why": "Separates within-group change from between-group effect.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "limits[3]",
+              "first": "Behaviour may be harder to shift than beliefs.",
+              "second": "Small baseline differences in age, flexibility, and sex mix could still matter.",
+              "why": "Visible baseline imbalances should appear in limits.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.domains[0]",
+              "first": "{\"domain\": \"Randomisation process\", \"judgement\": \"low\", \"reason\": \"Allocation was random with concealed …",
+              "second": "{\"domain\": \"Randomisation process\", \"judgement\": \"some concerns\", \"reason\": \"Sealed envelopes were used, …",
+              "why": "Randomisation methods were incompletely reported.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.domains[4]",
+              "first": "{\"domain\": \"Selection of the reported result\", \"judgement\": \"low\", \"reason\": \"The trial …",
+              "second": "{\"domain\": \"Selection of the reported result\", \"judgement\": \"some concerns\", \"reason\": \"Trial …",
+              "why": "Low risk is not justified from reported methods.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "Automated check",
+              "first": "certainty corrected",
+              "second": "card.appraisal.certainty",
+              "why": "Certainty did not match the GRADE rows, so code corrected it. Check the rows.",
+              "resolved": "left open"
+            }
+          ],
+          "external": [],
+          "external_searched": "External ratings not searched for this automated edition."
+        }
+      },
+      "patient_explanation": "A very short educational video can change what people believe about their back, but in this study it did not change how they lifted boxes right away. We do not know if the belief change lasts or helps people with back pain.",
+      "open_questions": [
+        "Does the belief change last beyond the same day?",
+        "Would adding practice or feedback change lifting behaviour?",
+        "Does this work in people with current low back pain?"
+      ],
+      "key_findings": [
+        "Beliefs improved more with the evidence-based video.",
+        "Lifting behaviour did not change in a group-specific way.",
+        "The study was small and exploratory.",
+        "All participants completed the trial."
+      ],
+      "type": "study",
+      "format": 2,
+      "item_id": "2026-W49-2",
+      "read_level": "full_text",
+      "source_ids": [
+        "study-2"
+      ],
+      "full_text": {
+        "status": "read",
+        "worth_getting": false,
+        "why": "Read the full source by AI; numbers checked against it."
+      },
+      "first_published": "2026-12-01"
+    },
+    {
+      "region": "cervical",
+      "title": "High-power laser plus physio: higher dose beat lower dose",
+      "evidence_tag": "established",
+      "evidence_note": "Full text was available.",
+      "confidence": "likely",
+      "confidence_note": "Methods and results were reported in full text.",
+      "impact": "changes_what_i_say",
+      "impact_line": "Higher-dose laser beat lower-dose laser with the same physiotherapy, but this cannot show laser itself beats physiotherapy.",
+      "summary": [
+        "52 adults aged 18–40 were randomised 1:1 to low-dose or high-dose laser plus the same exercise programme.",
+        "The higher-dose group had better short-term pain, disability, and motion outcomes than the lower-dose group.",
+        "No sham or exercise-only arm means the independent effect of laser remains unknown."
+      ],
+      "pico": {
+        "p": "Adults with nonspecific neck pain",
+        "i": "High-dose high-power laser therapy plus conventional physiotherapy",
+        "c": "Lower-dose high-power laser therapy plus the same physiotherapy",
+        "o": "Pain, neck disability, and cervical range of motion"
+      },
+      "key_numbers": [
+        {
+          "value": "52",
+          "label": "total participants"
+        },
+        {
+          "value": "26/26",
+          "label": "group sizes"
+        },
+        {
+          "value": "18–40",
+          "label": "age range"
+        },
+        {
+          "value": "12",
+          "label": "treatment sessions"
+        }
+      ],
+      "limits": [
+        "Single centre.",
+        "No sham or exercise-only control.",
+        "Short-term only; no follow-up.",
+        "Groups differed at baseline on pain and some ROM.",
+        "Allocation concealment was not implemented."
+      ],
+      "condition": "Nonspecific neck pain",
+      "playbook_step": "treat",
+      "bottom_line": "In this trial, adding a higher-dose laser protocol to conventional physiotherapy produced better short-term pain, disability, and range-of-motion results than a lower-dose protocol. That is a dose-comparison result, not proof that laser adds benefit beyond physiotherapy alone.",
+      "methods": {
+        "design": "Randomised controlled trial",
+        "setting": "Outpatient clinic, Faculty of Physical Therapy, Deraya University",
+        "participants": "52 adults with nonspecific neck pain, age 18–40",
+        "intervention": "High-power laser therapy plus the same conventional physiotherapy programme in both groups",
+        "comparator": "Lower-dose high-power laser therapy plus the same conventional physiotherapy programme",
+        "follow_up": "Pre to post treatment over 4 weeks",
+        "primary_outcome": "VAS pain intensity"
+      },
+      "results": [
+        {
+          "outcome": "VAS",
+          "timepoint": "post-treatment",
+          "result": "High dose was lower by 2.59 points",
+          "effect": "−2.59 (95% CI −3.02 to −2.16)",
+          "meaning": "Clear short-term pain advantage",
+          "detail": "The conditional between-group estimate favoured the high-dose group for pain intensity, with all confidence limits below zero.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "NDI",
+          "timepoint": "post-treatment",
+          "result": "High dose was lower by 9.62 points",
+          "effect": "−9.62 (95% CI −10.88 to −8.35)",
+          "meaning": "Clear short-term disability advantage",
+          "detail": "The conditional between-group estimate favoured the high-dose group for neck disability, with all confidence limits below zero.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "ROM",
+          "timepoint": "post-treatment",
+          "result": "All directions favoured high dose",
+          "effect": "3.89° to 10.12°",
+          "meaning": "Better short-term motion",
+          "detail": "Adjusted differences favoured the high-dose group for flexion, extension, both lateral flexions, and both rotations; all 95% CIs excluded zero.",
+          "verdict": "unclear"
+        }
+      ],
+      "how_to_apply": [
+        "Do not read this as proof that laser works on its own.",
+        "If using a similar protocol, keep the exercise programme identical across groups.",
+        "Expect short-term changes only; the study did not test durability.",
+        "Dose may matter, but the best dose is still uncertain from one trial."
+      ],
+      "applies_to": [
+        "Adults 18–40 with nonspecific neck pain",
+        "Short-term outpatient rehabilitation",
+        "Laser added to a standard exercise programme"
+      ],
+      "not_for": [
+        "Cervical radiculopathy",
+        "Post-surgical neck pain",
+        "Long-term effect claims"
+      ],
+      "appraisal": {
+        "certainty": "low",
+        "strengths": [
+          "Randomised allocation.",
+          "All 52 participants completed follow-up.",
+          "Primary analysis used baseline-adjusted models.",
+          "Trial registration was reported."
+        ],
+        "weaknesses": [
+          "No sham or exercise-only comparator.",
+          "Allocation concealment was absent.",
+          "Self-reported outcomes; blinding success not reported.",
+          "Baseline imbalances favoured the lower-dose group for pain and some ROM.",
+          "Single centre and short follow-up."
+        ],
+        "funding_conflicts": "Open access funding from STDF in cooperation with EKB; authors declared no competing interests.",
+        "appraised_from": "full_text",
+        "tool": "RoB 2",
+        "overall_risk_of_bias": "some concerns",
+        "domains": [
+          {
+            "domain": "Randomisation process",
+            "judgement": "some concerns",
+            "reason": "Random allocation was used, but allocation concealment was not implemented and baseline pain/ROM differed.",
+            "support": "P24-P25, P165-P173"
+          },
+          {
+            "domain": "Deviations from intended interventions",
+            "judgement": "some concerns",
+            "reason": "Participants were blinded and exercise was matched, but treating therapists knew dose and deviations from protocol were not reported.",
+            "support": "P24; P97-P107"
+          },
+          {
+            "domain": "Missing outcome data",
+            "judgement": "low",
+            "reason": "All 52 recruited participants completed the intervention and were analysed.",
+            "support": "P22"
+          },
+          {
+            "domain": "Measurement of the outcome",
+            "judgement": "some concerns",
+            "reason": "VAS and NDI were self-reported; participant blinding was attempted, but blinding success was not reported.",
+            "support": "P24; P46-P47; P75"
+          },
+          {
+            "domain": "Selection of the reported result",
+            "judgement": "some concerns",
+            "reason": "Registration was reported, but no protocol or prespecified analysis plan was presented and multiple analyses were reported.",
+            "support": "P19; P139-P140"
+          }
+        ],
+        "grade": [
+          {
+            "domain": "risk of bias",
+            "judgement": "serious",
+            "reason": "Unblinded self-report, absent allocation concealment, and baseline imbalance weaken confidence."
+          },
+          {
+            "domain": "inconsistency",
+            "judgement": "not applicable",
+            "reason": "Single trial."
+          },
+          {
+            "domain": "indirectness",
+            "judgement": "not serious",
+            "reason": "Population, intervention, comparator, and outcomes match the clinical question closely."
+          },
+          {
+            "domain": "imprecision",
+            "judgement": "serious",
+            "reason": "The confidence interval is precise for the measured contrast, but the study is small and no prespecified MCID for VAS is provided here."
+          },
+          {
+            "domain": "publication bias",
+            "judgement": "not applicable",
+            "reason": "Single trial."
+          }
+        ],
+        "clinical_significance": [
+          "VAS favoured the higher-dose group by 2.59 points, but the paper does not give a VAS MCID for this population.",
+          "The paper notes an approximate MCID for NDI, but that threshold is for change scores, not this adjusted between-group contrast.",
+          "The pain result is statistically clear, but the clinical size is harder to judge from the paper alone."
+        ],
+        "comparator_fairness": [
+          "Dose differed while the exercise programme was matched.",
+          "Comparator was not a sham and may understate nonspecific effects.",
+          "Contact time and supervision were similar across groups."
+        ],
+        "alternative_explanations": [
+          "Baseline imbalance could exaggerate the apparent benefit.",
+          "Regression to the mean may contribute because the higher-dose group started worse on pain.",
+          "Natural recovery and the shared exercise programme could explain part of the improvement.",
+          "Expectation effects are possible because sham blinding was absent."
+        ],
+        "spin": [
+          "The abstract and conclusion stay focused on the randomised comparison.",
+          "The paper is careful to say it cannot isolate the independent effect of laser.",
+          "Within-group gains are reported, but the main claim is based on between-group contrasts."
+        ],
+        "fit_with_evidence": [
+          "The paper cites prior work suggesting HPLT may help neck pain, but it adds a dose-comparison rather than a laser-vs-no-laser test.",
+          "This is consistent with a playbook view that laser remains adjunctive and dose-uncertain."
+        ],
+        "external_validity": [
+          "Reasonable for adults with nonspecific neck pain seen in outpatient rehab.",
+          "Less direct for older adults, chronic complex pain, or radicular neck pain.",
+          "Single-centre Egyptian sample and a supervised 4-week protocol limit transfer to routine Australian practice."
+        ],
+        "would_change_my_mind": [
+          "A sham-controlled trial showing the same dose advantage.",
+          "A larger multicentre trial with concealed allocation and blinded outcome assessment.",
+          "Long-term follow-up showing durable functional benefit."
+        ],
+        "verification": {
+          "status": "disagreements",
+          "checked_by": "AI critic pass by a second model (full text); every number checked against the passages it cites; not clinician-reviewed",
+          "checked_at": "2026-12-01T22:10:33.406657+00:00",
+          "disagreements": [
+            {
+              "item": "results[2]",
+              "first": "{\"outcome\": \"ROM\", \"timepoint\": \"post-treatment\", \"result\": \"All directions favoured high dose\", \"effect\": …",
+              "second": "{\"outcome\": \"ROM\", \"timepoint\": \"post-treatment\", \"result\": \"All directions favoured high dose\", \"effect\": …",
+              "why": "Effect range omitted the 3.89° contrast and verdict was not descriptive.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.domains[1]",
+              "first": "{\"domain\": \"Deviations from intended interventions\", \"judgement\": \"some concerns\", \"reason\": \"Both groups …",
+              "second": "{\"domain\": \"Deviations from intended interventions\", \"judgement\": \"some concerns\", \"reason\": \"Participants were …",
+              "why": "Draft wrongly said participants were not fully blinded.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.domains[3]",
+              "first": "{\"domain\": \"Measurement of the outcome\", \"judgement\": \"some concerns\", \"reason\": \"VAS and …",
+              "second": "{\"domain\": \"Measurement of the outcome\", \"judgement\": \"some concerns\", \"reason\": \"VAS and …",
+              "why": "Draft incorrectly said participants knew their group.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.domains[4]",
+              "first": "{\"domain\": \"Selection of the reported result\", \"judgement\": \"low\", \"reason\": \"Primary analysis …",
+              "second": "{\"domain\": \"Selection of the reported result\", \"judgement\": \"some concerns\", \"reason\": \"Registration …",
+              "why": "Paper does not report a prespecified analysis plan.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.weaknesses[2]",
+              "first": "Primary self-reported outcome was not blinded.",
+              "second": "Self-reported outcomes; blinding success not reported.",
+              "why": "Current wording falsely says outcomes were unblinded.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "Second reader's concern",
+              "first": "Not raised in the first reading",
+              "second": "Raised by the second reader",
+              "why": "Single small dose-comparison trial should not change practice alone.",
+              "resolved": "left open"
+            }
+          ],
+          "external": [],
+          "external_searched": "External ratings not searched for this automated edition."
+        }
+      },
+      "patient_explanation": "In this study, the higher laser dose worked better than the lower dose when both groups also did the same exercise programme. It does not tell us whether laser helps more than exercise alone, because that comparison was not tested.",
+      "open_questions": [
+        "Does laser add benefit beyond exercise alone?",
+        "Is the dose-response effect durable?",
+        "Which patients benefit most?"
+      ],
+      "key_findings": [
+        "High-dose laser outperformed low-dose laser on pain and disability.",
+        "Both groups improved over 4 weeks.",
+        "The study did not test laser against exercise alone or sham.",
+        "Baseline differences and lack of blinding limit confidence."
+      ],
+      "type": "study",
+      "format": 2,
+      "item_id": "2026-W49-3",
+      "read_level": "full_text",
+      "source_ids": [
+        "study-3"
+      ],
+      "full_text": {
+        "status": "read",
+        "worth_getting": false,
+        "why": "Read the full source by AI; numbers checked against it."
+      },
+      "first_published": "2026-11-27"
+    },
+    {
+      "region": "lumbar",
+      "title": "Manual therapy may help SIJ pain short term",
+      "evidence_tag": "practice_gap",
+      "evidence_note": [
+        "P105",
+        "P111",
+        "P124",
+        "P130",
+        "P136",
+        "P247",
+        "P281",
+        "P289",
+        "P290",
+        "P291"
+      ],
+      "confidence": "certain",
+      "confidence_note": "Numbers and methods were directly reported.",
+      "impact": "changes_what_i_say",
+      "impact_line": "I would frame manual therapy as a possible short-term option for SIJ pain, but with very low certainty and uncertain safety.",
+      "summary": [
+        "26 RCTs; 1,923 analysed participants.",
+        "Pain, disability, and study-defined response all favoured manual therapy.",
+        "Heterogeneity was high and safety reporting was sparse.",
+        "The authors graded all core outcomes as very low certainty."
+      ],
+      "pico": {
+        "p": "Adults with sacroiliac joint dysfunction",
+        "i": "Manual therapy, alone or with co-interventions",
+        "c": "Nonmanual care, exercise, medication, acupuncture, or sham",
+        "o": "Pain, disability/function, clinical response, adverse events"
+      },
+      "key_numbers": [
+        {
+          "value": "26",
+          "label": "RCTs included"
+        },
+        {
+          "value": "844",
+          "label": "VAS participants"
+        },
+        {
+          "value": "-1.33",
+          "label": "VAS SMD"
+        },
+        {
+          "value": "1.27",
+          "label": "Clinical response RR"
+        }
+      ],
+      "limits": [
+        "Most trials had some or high risk of bias.",
+        "VAS and clinical response showed substantial heterogeneity.",
+        "Clinical response used study-defined, nonstandard criteria.",
+        "Safety data were reported in only a few studies."
+      ],
+      "condition": "Sacroiliac joint dysfunction",
+      "playbook_step": "treat",
+      "bottom_line": "Manual therapy was associated with better short-term pain, disability, and study-defined response in SIJ dysfunction, but the review rates the evidence very low and safety reporting is too thin to be reassuring.",
+      "methods": {
+        "design": "Systematic review and meta-analysis of randomized controlled trials",
+        "setting": "International databases; studies published mainly in China",
+        "participants": "26 RCTs; 1,923 analysed participants with clinical SIJD",
+        "intervention": "Manual therapy, including tuina, manipulation, Mulligan mobilization, and muscle energy techniques",
+        "comparator": "Nonmanual care, exercise, physical therapy, medication, acupuncture, sham manual therapy",
+        "follow_up": "Short-term post-intervention",
+        "primary_outcome": "Not reported"
+      },
+      "results": [
+        {
+          "outcome": "VAS pain",
+          "timepoint": "Post-intervention",
+          "result": "SMD -1.33 (95% CI -1.72 to -0.95); 14 studies, 844 participants",
+          "effect": "SMD -1.33 (95% CI -1.72 to -0.95)",
+          "meaning": "Short-term pain favoured manual therapy.",
+          "detail": "The pooled VAS result was statistically significant, but it was reported as an SMD, so the absolute pain change cannot be mapped cleanly to the original scale from the review alone. Heterogeneity was high.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "Clinical response",
+          "timepoint": "Post-intervention",
+          "result": "RR 1.27 (95% CI 1.16 to 1.39); 17 studies, 1,441 participants",
+          "effect": "RR 1.27 (95% CI 1.16 to 1.39)",
+          "meaning": "More study-defined responders with manual therapy.",
+          "detail": "This outcome used each trial's own non-standard 'total effective rate', so the pooled RR is hard to translate into a patient-important benefit.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "ODI",
+          "timepoint": "Post-intervention",
+          "result": "MD -12.46 (95% CI -21.68 to -3.24); 6 studies, 276 participants",
+          "effect": "MD -12.46 (95% CI -21.68 to -3.24)",
+          "meaning": "Disability favoured manual therapy.",
+          "detail": "The mean difference favoured manual therapy, but heterogeneity was extremely high and the review did not supply a clear MCID for this pooled scale in SIJD.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "Adverse events",
+          "timepoint": "Trial period",
+          "result": "No serious adverse event was reported; only two studies had trial-specific harms data.",
+          "meaning": "Safety remains uncertain.",
+          "detail": "The review found no serious events in the few studies that actively reported harms, but most trials did not describe systematic adverse-event ascertainment.",
+          "verdict": "descriptive"
+        }
+      ],
+      "how_to_apply": [
+        "Use as a short-term conservative option, not as proven definitive care.",
+        "Prefer shared decision-making because certainty is very low.",
+        "Do not assume one manual technique is superior.",
+        "Check diagnosis carefully; the included studies used mixed criteria.",
+        "Expect uncertainty about durability and harms."
+      ],
+      "applies_to": [
+        "Adults with SIJD-like presentations",
+        "Short-term symptom management",
+        "Manual therapy delivered by trained clinicians"
+      ],
+      "not_for": [
+        "Claims of long-term benefit",
+        "Claims of established safety",
+        "Choosing a single superior manual technique"
+      ],
+      "appraisal": {
+        "certainty": "very low",
+        "strengths": [
+          "Registered review",
+          "Large pooled sample",
+          "Multiple databases searched",
+          "Risk of bias and GRADE assessed",
+          "Subgroup and sensitivity analyses performed"
+        ],
+        "weaknesses": [
+          "Some trials showed baseline imbalances and poor randomisation reporting",
+          "Outcome definitions were inconsistent",
+          "Heterogeneity was high",
+          "Safety reporting was sparse",
+          "Many studies were from one country"
+        ],
+        "funding_conflicts": "Supported by Chinese public funding; authors declared no commercial or financial conflict.",
+        "appraised_from": "full_text",
+        "tool": "AMSTAR 2",
+        "overall_risk_of_bias": "some concerns",
+        "domains": [
+          {
+            "domain": "Protocol registered before review",
+            "judgement": "low",
+            "reason": "Review was registered in PROSPERO before publication.",
+            "support": "P14: PROSPERO registration stated."
+          },
+          {
+            "domain": "Adequate literature search",
+            "judgement": "low",
+            "reason": "Nine databases were searched without language restriction.",
+            "support": "P17: databases and no language restriction."
+          },
+          {
+            "domain": "Justified exclusions",
+            "judgement": "some concerns",
+            "reason": "Exclusions were grouped by type, but a full list with reasons was not provided.",
+            "support": "P104-P105: excluded and included reports summarised."
+          },
+          {
+            "domain": "Risk of bias assessed in included studies",
+            "judgement": "some concerns",
+            "reason": "RoB 2 was applied to one selected patient-reported outcome per study, not every outcome analysed.",
+            "support": "P91: one selected patient-reported outcome per study."
+          },
+          {
+            "domain": "Appropriate meta-analytic methods",
+            "judgement": "some concerns",
+            "reason": "Random-effects models were used, but heterogeneity was high and outcome definitions differed.",
+            "support": "P94-P96, P124-P130: random-effects and heterogeneity noted."
+          },
+          {
+            "domain": "RoB considered when interpreting results",
+            "judgement": "low",
+            "reason": "The discussion links the pooled findings to bias, heterogeneity, and limited certainty.",
+            "support": "P367-P369: interpretation tied to bias and GRADE."
+          },
+          {
+            "domain": "Publication bias assessed",
+            "judgement": "low",
+            "reason": "Funnel plots, Begg and Egger tests, and trim-and-fill were reported.",
+            "support": "P96, P237-P238: bias checks described."
+          }
+        ],
+        "grade": [
+          {
+            "domain": "risk of bias",
+            "judgement": "very serious",
+            "reason": "22/26 selected results were high risk overall; VAS is self-reported and unblinded in most trials."
+          },
+          {
+            "domain": "inconsistency",
+            "judgement": "very serious",
+            "reason": "VAS heterogeneity was very high and unexplained (I2 84%)."
+          },
+          {
+            "domain": "indirectness",
+            "judgement": "not serious",
+            "reason": "The review addressed SIJD, manual therapy, and short-term pain/disability outcomes directly."
+          },
+          {
+            "domain": "imprecision",
+            "judgement": "not serious",
+            "reason": "VAS pooled 844 participants; 95% CI −1.72 to −0.95 did not cross no effect."
+          },
+          {
+            "domain": "publication bias",
+            "judgement": "serious",
+            "reason": "Small-study effects were suggested for VAS and clinical response."
+          }
+        ],
+        "clinical_significance": [
+          "The VAS effect is statistically clear, but the review does not provide an MCID-anchored translation from the SMD.",
+          "The ODI point estimate may matter clinically, but the CI is wide and the review itself says clinical translatability is limited.",
+          "The clinical-response RR is not directly patient-important because the responder definition varied across studies.",
+          "No NNT can be derived from the data reported here."
+        ],
+        "comparator_fairness": [
+          "Comparators varied and were often active, but some were passive or placebo-like.",
+          "Expectation and contact-time balance were not clearly described across studies.",
+          "The comparison is not obviously a straw man overall, but it is uneven."
+        ],
+        "alternative_explanations": [
+          "Natural recovery may explain part of the short-term change.",
+          "Regression to the mean is plausible in painful fluctuating conditions.",
+          "Contextual effects and unblinded self-report could inflate pain outcomes.",
+          "Co-interventions and variable control treatments could contribute to benefit."
+        ],
+        "spin": [
+          "The abstract and conclusion stay close to the pooled outcomes, but the wording still leans optimistic given very low certainty.",
+          "The paper does acknowledge heterogeneity, bias, and safety gaps.",
+          "Clinical efficacy is a study-defined surrogate rather than a validated patient-centred responder measure."
+        ],
+        "fit_with_evidence": [
+          "The authors say their findings broadly match earlier reviews, but add GRADE and safety synthesis.",
+          "This is consistent with a cautious Atlas-style message: possible short-term benefit, not firm proof.",
+          "This review adds GRADE, safety synthesis, and small-study-effect checks beyond earlier reviews."
+        ],
+        "external_validity": [
+          "✓ Adults with SIJD and short-term symptom outcomes resemble common clinical presentations.",
+          "✓ Multiple manual therapy styles are represented.",
+          "✗ Most studies were conducted in China.",
+          "✗ Many participants were younger or mixed, and chronicity varied widely from days to 10 years."
+        ],
+        "would_change_my_mind": [
+          "A larger, well-blinded, preregistered RCT with standard SIJD criteria and validated outcomes.",
+          "Consistent benefit on pain and disability with better harms reporting.",
+          "Longer follow-up showing durable benefit without major adverse effects."
+        ],
+        "verification": {
+          "status": "disagreements",
+          "checked_by": "AI critic pass by a second model (full text); every number checked against the passages it cites; not clinician-reviewed",
+          "checked_at": "2026-12-01T22:10:33.406657+00:00",
+          "disagreements": [
+            {
+              "item": "methods.primary outcome",
+              "first": "VAS pain",
+              "second": "Not reported",
+              "why": "Review did not state a primary outcome.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.domains[3]",
+              "first": "{\"domain\": \"Risk of bias assessed in included studies\", \"judgement\": \"low\", \"reason\": …",
+              "second": "{\"domain\": \"Risk of bias assessed in included studies\", \"judgement\": \"some concerns\", …",
+              "why": "RoB assessment was limited to one outcome per study.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.domains[5].domain",
+              "first": "Risk of bias considered when interpreting results",
+              "second": "RoB considered when interpreting results",
+              "why": "Fixes missing-bias-domain validator mismatch.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.grade[0]",
+              "first": "{\"domain\": \"risk of bias\", \"judgement\": \"serious\", \"reason\": \"Most included trials had …",
+              "second": "{\"domain\": \"risk of bias\", \"judgement\": \"very serious\", \"reason\": \"22/26 selected results …",
+              "why": "Primary outcome bias downgrade was too mild.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.grade[1]",
+              "first": "{\"domain\": \"inconsistency\", \"judgement\": \"serious\", \"reason\": \"VAS and disability outcomes showed high …",
+              "second": "{\"domain\": \"inconsistency\", \"judgement\": \"very serious\", \"reason\": \"VAS heterogeneity was very high …",
+              "why": "Primary outcome heterogeneity warrants larger downgrade.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.grade[3]",
+              "first": "{\"domain\": \"imprecision\", \"judgement\": \"serious\", \"reason\": \"CIs were fairly wide for pooled …",
+              "second": "{\"domain\": \"imprecision\", \"judgement\": \"not serious\", \"reason\": \"VAS pooled 844 participants; 95% …",
+              "why": "Primary outcome CI was not imprecise.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.fit with evidence[2]",
+              "first": "I could not verify an external review specific enough to override …",
+              "second": "This review adds GRADE, safety synthesis, and small-study-effect checks beyond earlier reviews.",
+              "why": "Removes process note from clinical field.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.weaknesses[0]",
+              "first": "Most trials had poor reporting of randomisation and blinding",
+              "second": "Some trials showed baseline imbalances and poor randomisation reporting",
+              "why": "Adds visible baseline imbalance limitation.",
+              "resolved": "Second reader's version used."
+            }
+          ],
+          "external": [],
+          "external_searched": "External ratings not searched for this automated edition."
+        }
+      },
+      "patient_explanation": "Manual therapy might help some people with sacroiliac joint pain in the short term, but the studies are weak and the safety data are thin. It is a reasonable option to discuss, not a proven fix.",
+      "open_questions": [
+        "Does benefit persist beyond the short term?",
+        "Which manual technique, if any, is best?",
+        "What harms occur when adverse events are tracked properly?"
+      ],
+      "key_findings": [
+        "Pain, disability, and study-defined response favoured manual therapy.",
+        "The review judged all core outcomes as very low certainty.",
+        "Most trials had substantial bias and heterogeneity.",
+        "Safety reporting was too limited to be reassuring."
+      ],
+      "type": "study",
+      "format": 2,
+      "item_id": "2026-W49-4",
+      "read_level": "full_text",
+      "source_ids": [
+        "study-4"
+      ],
+      "full_text": {
+        "status": "read",
+        "worth_getting": false,
+        "why": "Read the full source by AI; numbers checked against it."
+      },
+      "first_published": "2026-11-12"
+    }
+  ],
+  "on_the_radar": [],
+  "filtered_out": [],
+  "sources": [
+    {
+      "id": "study-1",
+      "citation": "Schoepp C, Praetorius A, Tennler J, Raeder C, Schroeder M, Hax J, Seelmann C, Ohmann T, Efe T, Dudda M, Neidlein C. Five-year outcomes after brace-free versus brace-based rehabilitation following isolated anterior cruciate ligament reconstruction with hamstring tendon autograft: long-term follow-up of a randomized controlled trial. Archives of orthopaedic and trauma surgery 2026.",
+      "verified": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43035607/",
+      "doi": "10.1007/s00402-026-06555-2",
+      "pmid": "43035607"
+    },
+    {
+      "id": "study-2",
+      "citation": "Müller-Schmid A, Bangerter C, Nagy P, Pfeiffer F, Bruderer-Hofstetter M, Christe G, Schmid S. A Short Evidence-Based, Belief-Focused Educational Video Improves Back Pain Beliefs but Not Lifting Behaviour in Healthy Office Workers: An Exploratory Randomised Controlled Trial. Musculoskeletal care 2026.",
+      "verified": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42924901/",
+      "doi": "10.1002/msc.70290",
+      "pmid": "42924901"
+    },
+    {
+      "id": "study-3",
+      "citation": "Araby YA, Mahfouz MM, Mabrouk OM. Effects of different doses of high-power laser therapy combined with conventional physiotherapy in patients with nonspecific neck pain: A randomized controlled trial. Lasers in medical science 2026.",
+      "verified": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099222/",
+      "doi": "10.1007/s10103-026-05067-0",
+      "pmid": "43099222"
+    },
+    {
+      "id": "study-4",
+      "citation": "Zhang P, Zhang Y, Zhang J, Li Y, Wang H, Zhang W, Li H. Efficacy and safety of manual therapy for sacroiliac joint dysfunction: a systematic review and meta-analysis. Frontiers in medicine 2026.",
+      "verified": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43100712/",
+      "doi": "10.3389/fmed.2026.1947672",
+      "pmid": "43100712"
+    }
+  ]
+}
