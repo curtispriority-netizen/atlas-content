@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "latest": "2026-W49",
+  "latest": "2026-W50",
   "editions": [
     {
       "id": "2026-W45",
@@ -34,6 +34,13 @@
       "id": "2026-W49",
       "path": "editions/2026-W49.json",
       "published_at": "2026-12-01T22:10:33.406657+00:00",
+      "item_count": 4,
+      "verdict": "4 full-text studies: AI-appraised, then checked by a second AI model and by code against the source. AI-checked, not clinician-reviewed. Treat judgements as a first draft."
+    },
+    {
+      "id": "2026-W50",
+      "path": "editions/2026-W50.json",
+      "published_at": "2026-12-08T21:12:25.993966+00:00",
       "item_count": 4,
       "verdict": "4 full-text studies: AI-appraised, then checked by a second AI model and by code against the source. AI-checked, not clinician-reviewed. Treat judgements as a first draft."
     }

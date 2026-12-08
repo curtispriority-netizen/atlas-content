@@ -1,0 +1,1333 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-W50",
+  "published_at": "2026-12-08T21:12:25.993966+00:00",
+  "verdict": "4 full-text studies: AI-appraised, then checked by a second AI model and by code against the source. AI-checked, not clinician-reviewed. Treat judgements as a first draft.",
+  "quiet_week": false,
+  "items": [
+    {
+      "region": "lower limb",
+      "title": "Video plus telecare did not clearly beat usual care",
+      "evidence_tag": "established",
+      "evidence_note": "Challenge pick: chosen to test usual physio practice. Full text; primary outcome and trial methods reported.",
+      "confidence": "certain",
+      "confidence_note": "Numbers and methods were reported clearly in the paper.",
+      "impact": "set_expectations",
+      "impact_line": "Expect at most a small pain reduction; this trial did not show a clear primary-outcome benefit.",
+      "summary": [
+        "330 adults were randomised to usual care, video only, or video plus telecare.",
+        "At 6 months, pairwise effects favoured intervention, but the primary test across 1 to 6 months was not significant.",
+        "Follow-up was high and similar across arms, so attrition is unlikely to explain the result.",
+        "The authors say the change may be clinically relevant."
+      ],
+      "pico": {
+        "p": "Older adults with acute musculoskeletal pain after ED or urgent care visits.",
+        "i": "Educational video plus telecare and PCP communication, or video only, added to usual care.",
+        "c": "Usual care.",
+        "o": "Change in Brief Pain Inventory total score at 1, 3, and 6 months."
+      },
+      "key_numbers": [
+        {
+          "value": "330",
+          "label": "randomised"
+        },
+        {
+          "value": "-0.55",
+          "label": "MD video vs usual care"
+        },
+        {
+          "value": "-0.58",
+          "label": "MD full vs usual care"
+        },
+        {
+          "value": "91.5%",
+          "label": "6-mo follow-up"
+        }
+      ],
+      "limits": [
+        "Primary outcome was self-reported, so expectation effects may matter.",
+        "Baseline opioid use, smoking, and sex differed somewhat across arms.",
+        "Most recruits came from urgent care, not emergency departments.",
+        "The sample was mostly White and from one US health system.",
+        "Post hoc pooled comparison was not prespecified."
+      ],
+      "condition": "Acute musculoskeletal pain",
+      "playbook_step": "treat",
+      "bottom_line": "In older adults with acute musculoskeletal pain, a brief video plus telecare may reduce pain a little, but the prespecified primary comparison was not significant. This does not establish a clear benefit over usual care.",
+      "methods": {
+        "design": "3-arm, parallel-group randomised clinical trial",
+        "setting": "EDs at UNC Hospitals and an orthopedic urgent care centre in North Carolina",
+        "participants": "Adults with acute musculoskeletal pain",
+        "intervention": "Video plus telecare plus PCP communication; video only; both added to usual care",
+        "comparator": "Usual care",
+        "follow_up": "1 week, 1, 3, 6, and 12 months",
+        "primary_outcome": "Change in Brief Pain Inventory total score at 1, 3, and 6 months"
+      },
+      "results": [
+        {
+          "outcome": "BPI total",
+          "timepoint": "1-6 mo",
+          "result": "3-arm test not significant",
+          "meaning": "Primary test was negative",
+          "detail": "Overall comparison across 1, 3, and 6 months was not significant; 6-month means were 2.84 usual care, 2.35 video, 2.22 full intervention.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "BPI total",
+          "timepoint": "6 mo",
+          "result": "video vs usual care",
+          "effect": "MD -0.55 (95% CI -1.14 to 0.04)",
+          "meaning": "Possible small benefit",
+          "detail": "Pairwise contrast was close to benefit, but the CI included no effect.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "BPI total",
+          "timepoint": "6 mo",
+          "result": "full intervention vs usual care",
+          "effect": "MD -0.58 (95% CI -1.17 to 0.00)",
+          "meaning": "Possible small benefit",
+          "detail": "Pairwise contrast reached the no-effect boundary but did not clearly exclude a meaningful effect.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "BPI total",
+          "timepoint": "6 mo",
+          "result": "pooled interventions vs usual care",
+          "effect": "MD -0.57 (95% CI -1.07 to -0.06)",
+          "meaning": "Small benefit, post hoc",
+          "detail": "Post hoc average of both intervention arms versus usual care; CI excludes no effect but includes effects below 0.5 points.",
+          "verdict": "unclear"
+        }
+      ],
+      "how_to_apply": [
+        "Use it as a low-intensity add-on, not a replacement for usual analgesic care.",
+        "Expect modest average benefit at best.",
+        "Do not over-interpret the post hoc pooled comparison.",
+        "Most useful when brief education and follow-up are feasible.",
+        "The usual-care comparator was not standardised, so local results may differ."
+      ],
+      "applies_to": [
+        "Older adults with acute musculoskeletal pain",
+        "ED or urgent care settings",
+        "Brief education plus follow-up models"
+      ],
+      "not_for": [
+        "Chronic pain populations",
+        "Patients unable to use telephone follow-up",
+        "Settings needing tightly standardised usual care"
+      ],
+      "appraisal": {
+        "certainty": "low",
+        "strengths": [
+          "Randomised three-arm design",
+          "Prespecified primary analysis",
+          "High follow-up",
+          "Baseline groups similar",
+          "Full-text reporting of methods and outcomes"
+        ],
+        "weaknesses": [
+          "Primary outcome was patient-reported",
+          "Patients and clinicians were not blinded",
+          "Usual care was discretionary and variable",
+          "Remote delivery during COVID-19 may have changed the intervention",
+          "Single US health-system sample"
+        ],
+        "funding_conflicts": "Funded by National Institute on Aging grant R01AG058702. One author reported personal fees; two authors reported grants or consultant payments during the study.",
+        "appraised_from": "full_text",
+        "tool": "RoB 2",
+        "overall_risk_of_bias": "some concerns",
+        "domains": [
+          {
+            "domain": "Randomisation process",
+            "judgement": "low",
+            "reason": "Sequence generation and allocation concealment were described and baseline groups were similar.",
+            "support": "Methods P22; Results P50, Table 1 P60-P86"
+          },
+          {
+            "domain": "Deviations from intended interventions",
+            "judgement": "some concerns",
+            "reason": "Groups were unblinded, and 22 of 107 video patients and 10 of 112 full-intervention patients did not receive the assigned intervention.",
+            "support": "Methods P24-P28; Discussion P148"
+          },
+          {
+            "domain": "Missing outcome data",
+            "judgement": "low",
+            "reason": "Loss to follow-up was low and similar across arms at 6 months.",
+            "support": "Results P49-P56"
+          },
+          {
+            "domain": "Measurement of the outcome",
+            "judgement": "some concerns",
+            "reason": "The primary outcome was self-reported pain, so knowledge of assignment could influence reporting.",
+            "support": "Methods P33; Methods P22 and P31"
+          },
+          {
+            "domain": "Selection of the reported result",
+            "judgement": "low",
+            "reason": "The protocol and statistical analysis plan were available, and the primary analysis matched the stated primary outcome.",
+            "support": "Methods P10, P42-P44"
+          }
+        ],
+        "grade": [
+          {
+            "domain": "risk of bias",
+            "judgement": "serious",
+            "reason": "Open-label self-reported pain outcome and unequal contact could influence reporting."
+          },
+          {
+            "domain": "inconsistency",
+            "judgement": "not applicable",
+            "reason": "Single trial."
+          },
+          {
+            "domain": "indirectness",
+            "judgement": "not serious",
+            "reason": "Older adults with acute musculoskeletal pain in acute care settings match the question closely."
+          },
+          {
+            "domain": "imprecision",
+            "judgement": "serious",
+            "reason": "The 95% CI for the main pairwise effects crossed no effect, and the trial did not clearly exclude a meaningful benefit."
+          },
+          {
+            "domain": "publication bias",
+            "judgement": "not applicable",
+            "reason": "Single trial."
+          }
+        ],
+        "clinical_significance": [
+          "The paper cites 0.5, 1.0, and 2.0 points as small, moderate, and large differences on 0-10 pain scales.",
+          "The observed differences were near that small threshold, but the confidence intervals still included no effect.",
+          "A clinically worthwhile effect cannot be ruled out, but the prespecified primary test was negative.",
+          "An NNT cannot be derived from a continuous pain score."
+        ],
+        "comparator_fairness": [
+          "Usual care was real-world and credible, but it was not standardised.",
+          "The intervention arms had more attention and contact than usual care.",
+          "Expectation effects were likely higher in the intervention arms."
+        ],
+        "alternative_explanations": [
+          "Natural recovery after an acute pain episode could explain some improvement.",
+          "Regression to the mean is plausible because entry required pain score at least 4.",
+          "More staff contact in the intervention arms could add contextual benefit.",
+          "Baseline opioid use, smoking, and sex differences could have influenced results."
+        ],
+        "spin": [
+          "The discussion notes the primary outcome was not statistically significant.",
+          "The paper also highlights the small size of the effect and the need for better multimodal strategies.",
+          "The post hoc pooled comparison should not drive the headline claim."
+        ],
+        "fit_with_evidence": [
+          "Consistent with the paper's own discussion that evidence for acute musculoskeletal pain education is limited and mixed.",
+          "Fits a playbook view that brief education may help a little, but is unlikely to be a stand-alone solution.",
+          "The result is directionally similar to other pain telecare work cited by the authors, but smaller."
+        ],
+        "external_validity": [
+          "Reasonable for older adults in US acute care settings with phone access.",
+          "Less transferable to younger patients, non-English speakers, or people with major sensory or cognitive impairment.",
+          "Urgent care dominated the sample, so it may fit Australian urgent care more than EDs.",
+          "Remote delivery during COVID-19 may not match usual Australian face-to-face practice."
+        ],
+        "would_change_my_mind": [
+          "A larger blinded or sham-controlled trial showing a clearly larger reduction in pain would strengthen confidence.",
+          "A replicated effect that clearly exceeds the small clinically important difference would change practice more than this study alone.",
+          "Evidence that the same approach reduces downstream chronic pain would also matter."
+        ],
+        "verification": {
+          "status": "disagreements",
+          "checked_by": "AI critic pass by a second model (full text); every number checked against the passages it cites; not clinician-reviewed",
+          "checked_at": "2026-12-08T21:12:25.993966+00:00",
+          "disagreements": [
+            {
+              "item": "results[0]",
+              "first": "{\"outcome\": \"BPI total\", \"timepoint\": \"6 mo\", \"result\": \"3-arm comparison not significant\", …",
+              "second": "{\"outcome\": \"BPI total\", \"timepoint\": \"1-6 mo\", \"result\": \"3-arm test not significant\", …",
+              "why": "Primary test was across 1-6 months, not only 6 months.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "results[3]",
+              "first": "{\"outcome\": \"BPI total\", \"timepoint\": \"6 mo\", \"result\": \"post hoc pooled intervention\", …",
+              "second": "{\"outcome\": \"BPI total\", \"timepoint\": \"6 mo\", \"result\": \"pooled interventions vs usual …",
+              "why": "Significant post hoc effect did not clearly clear the small-difference threshold.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "limits[1]",
+              "first": "Patients could not be blinded.",
+              "second": "Baseline opioid use, smoking, and sex differed somewhat across arms.",
+              "why": "Visible baseline imbalances should be acknowledged.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.alternative explanations[3]",
+              "first": "Baseline imbalances were not obvious, and follow-up was similar.",
+              "second": "Baseline opioid use, smoking, and sex differences could have influenced results.",
+              "why": "Current text wrongly says baseline imbalances were not obvious.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.domains[1].reason",
+              "first": "Patients and clinicians knew group assignment, and the intervention arms had …",
+              "second": "Groups were unblinded, and 22 of 107 video patients and 10 …",
+              "why": "Unequal contact is comparator design, not deviation bias.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "summary[1]",
+              "first": "At 6 months, pain was lower by about 0.6 points, but …",
+              "second": "At 6 months, pairwise effects favoured intervention, but the primary test …",
+              "why": "Removes approximate unsupported number and clarifies primary test.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.clinical significance[0]",
+              "first": "The paper describes 0.5 on a 0 to 10 pain scale …",
+              "second": "The paper cites 0.5, 1.0, and 2.0 points as small, moderate, …",
+              "why": "Use the exact printed thresholds.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "key numbers",
+              "first": "[{\"value\": \"330\", \"label\": \"randomised\", \"evidence_refs\": [\"P49\", \"P53\"]}, {\"value\": \"0.55\", \"label\": \"video …",
+              "second": "[{\"value\": \"330\", \"label\": \"randomised\", \"evidence_refs\": [\"P49\", \"P53\"]}, {\"value\": \"-0.55\", \"label\": \"MD …",
+              "why": "Use exact printed between-group differences.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "Second reader's concern",
+              "first": "Not raised in the first reading",
+              "second": "Raised by the second reader",
+              "why": "Region label says lower limb, but pain sites were mixed musculoskeletal presentations.",
+              "resolved": "left open"
+            }
+          ],
+          "external": [],
+          "external_searched": "External ratings not searched for this automated edition."
+        }
+      },
+      "patient_explanation": "This study tested a short educational video and follow-up calls for older people with recent muscle or joint pain. It may help a little, but the main result was not strong enough to prove a clear benefit over usual care.",
+      "open_questions": [
+        "Does the effect persist without pandemic-era remote delivery?",
+        "Which patients benefit most from telecare?",
+        "Can it reduce later chronic pain, not just short-term pain?"
+      ],
+      "key_findings": [
+        "330 patients were randomised.",
+        "Pain was a little lower with the intervention, but the main test was not significant.",
+        "Follow-up was 91.5% at 6 months.",
+        "The authors judged the change to be near a small clinically important difference."
+      ],
+      "type": "study",
+      "format": 2,
+      "item_id": "2026-W50-1",
+      "read_level": "full_text",
+      "source_ids": [
+        "study-1"
+      ],
+      "full_text": {
+        "status": "read",
+        "worth_getting": false,
+        "why": "Read the full source by AI; numbers checked against it."
+      },
+      "first_published": "2026-12-01"
+    },
+    {
+      "region": "lower limb",
+      "title": "Exploratory subgroup signals in proximal hamstring tendinopathy",
+      "evidence_tag": "practice_gap",
+      "evidence_note": "Exploratory moderator analysis of an RCT; not a definitive treatment-effect study.",
+      "confidence": "certain",
+      "confidence_note": "Full text supplied, including methods and tables.",
+      "impact": "set_expectations",
+      "impact_line": "These subgroup signals are hypothesis-generating only; they should not be used alone to choose physical therapy or shockwave therapy.",
+      "summary": [
+        "100 participants from a randomised trial were analysed for baseline effect modifiers of VISA-H response.",
+        "No modifier was seen at the 12-week primary time point.",
+        "Age 50+, male sex, higher kinesiophobia, and higher activity level showed time-specific interactions.",
+        "Authors say the analysis was exploratory, underpowered, and vulnerable to type I error."
+      ],
+      "pico": {
+        "p": "People with proximal hamstring tendinopathy in a randomised trial",
+        "i": "Individualised physical therapy versus extracorporeal shockwave therapy",
+        "c": "The alternate intervention",
+        "o": "VISA-H treatment-effect modification by baseline characteristics"
+      },
+      "key_numbers": [
+        {
+          "value": "100",
+          "label": "trial participants"
+        },
+        {
+          "value": "13",
+          "label": "candidate modifiers"
+        },
+        {
+          "value": "12 weeks",
+          "label": "primary time point"
+        }
+      ],
+      "limits": [
+        "Exploratory, not prespecified in the protocol.",
+        "Underpowered for moderator effects.",
+        "Multiple testing raises false-positive risk.",
+        "No therapist or clinic clustering analysis.",
+        "Baseline symptom duration and self-reported weight/BMI differed between groups."
+      ],
+      "condition": "Proximal hamstring tendinopathy",
+      "playbook_step": "classify",
+      "bottom_line": "The study suggests possible treatment modifiers in proximal hamstring tendinopathy, but the signals are unstable across time points and come from an underpowered exploratory analysis. Use them to generate questions, not to individualise treatment with confidence.",
+      "methods": {
+        "design": "Exploratory effect modifier analysis of a randomised clinical trial",
+        "setting": "15 private physical therapy clinics in Melbourne and Ballarat, Victoria, Australia",
+        "participants": "100 adults aged 18 to 65 years with PHT symptoms for 3 months or more",
+        "intervention": "Individualised physical therapy",
+        "comparator": "Extracorporeal shockwave therapy",
+        "follow_up": "4, 12, 26, and 52 weeks",
+        "primary_outcome": "VISA-H"
+      },
+      "results": [
+        {
+          "outcome": "Age interaction",
+          "timepoint": "26 weeks",
+          "result": "Age 50+ favoured shockwave therapy; interaction 16.1 (95% CI 0.9 to 31.3); P = .038",
+          "effect": "16.1 points (95% CI 0.9 to 31.3)",
+          "meaning": "Shockwave looked better in older participants",
+          "detail": "The paper reports a significant age-by-treatment-by-time interaction at 26 weeks only. The authors state this was above the VISA-H minimal clinically important difference.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "Sex interaction",
+          "timepoint": "52 weeks",
+          "result": "Male sex favoured shockwave therapy; interaction −21.6 (95% CI −37.2 to −5.9); P = .007",
+          "effect": "−21.6 points (95% CI −37.2 to −5.9)",
+          "meaning": "Shockwave looked better in men",
+          "detail": "The paper reports a significant sex-by-treatment-by-time interaction at 52 weeks only. The authors state the subgroup effect exceeded the VISA-H minimal clinically important difference.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "Kinesiophobia interaction",
+          "timepoint": "26 weeks",
+          "result": "Higher TSK-11 favoured shockwave therapy; interaction −1.6 (95% CI −2.9 to −0.3); P = .014",
+          "effect": "−1.6 per TSK-11 point (95% CI −2.9 to −0.3)",
+          "meaning": "Shockwave looked better with higher kinesiophobia",
+          "detail": "The paper reports a significant kinesiophobia-by-treatment-by-time interaction at 26 weeks only. The authors say the effect was not maintained at 52 weeks.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "Activity interaction",
+          "timepoint": "52 weeks",
+          "result": "Higher activity favoured PT; 10.4 (95% CI 3.1 to 17.7); P=.006",
+          "effect": "10.4 points (95% CI 3.1 to 17.7)",
+          "meaning": "PT looked better with higher activity",
+          "detail": "Significant activity-by-treatment-by-time interaction at 52 weeks only.",
+          "verdict": "unclear"
+        }
+      ],
+      "how_to_apply": [
+        "Treat these as hypotheses for future stratified trials, not firm selection rules.",
+        "Do not assume the same modifier will apply across all time points.",
+        "Use the full clinical picture, because the main trial found no overall VISA-H difference.",
+        "Be cautious if using age, sex, or activity level to steer care from a single study."
+      ],
+      "applies_to": [
+        "Adults with proximal hamstring tendinopathy",
+        "Private clinic rehabilitation settings similar to the trial"
+      ],
+      "not_for": [
+        "Children or adults outside the study age range",
+        "Automatic treatment selection based on one exploratory subgroup analysis"
+      ],
+      "appraisal": {
+        "certainty": "low",
+        "strengths": [
+          "Randomised parent trial.",
+          "Concealed allocation.",
+          "Multiple follow-up time points.",
+          "Follow-up completeness was generally good.",
+          "Full text reports interaction estimates and CIs."
+        ],
+        "weaknesses": [
+          "Moderator analysis was secondary and not prespecified.",
+          "Small sample for subgroup testing.",
+          "Multiple comparisons raise false positives.",
+          "No therapist or clinic clustering adjustment.",
+          "Outcome was patient-reported."
+        ],
+        "funding_conflicts": "No funding support; authors reported no conflicts of interest.",
+        "appraised_from": "full_text",
+        "tool": "RoB 2",
+        "overall_risk_of_bias": "high",
+        "domains": [
+          {
+            "domain": "Randomisation process",
+            "judgement": "low",
+            "reason": "Random sequence was generated electronically and allocation was concealed.",
+            "support": "Methods P11-P12: remote researcher generated sequence, concealed assignment."
+          },
+          {
+            "domain": "Deviations from intended interventions",
+            "judgement": "unclear",
+            "reason": "Open-label active treatments, but adherence, contamination, and co-interventions were not reported.",
+            "support": "Methods P14-P16, Results P80: interventions described; adherence or contamination not reported."
+          },
+          {
+            "domain": "Missing outcome data",
+            "judgement": "some concerns",
+            "reason": "Outcome data were complete for 85% to 100% at follow-up, so attrition was not trivial and differential missingness is not fully described.",
+            "support": "Results P80 and Methods P44: missing data handled with mixed models; follow-up ranged 85% to 100%."
+          },
+          {
+            "domain": "Measurement of the outcome",
+            "judgement": "some concerns",
+            "reason": "VISA-H was self-administered, and participants knew their assignment, so reporting could have been influenced by allocation.",
+            "support": "Methods P39-P41: self-administered questionnaires; P14-P16: unblinded treatment delivery implied."
+          },
+          {
+            "domain": "Selection of the reported result",
+            "judgement": "high",
+            "reason": "The moderator analysis was exploratory and effect modifiers were not prespecified, with multiple time points and subgroup contrasts reported selectively.",
+            "support": "Methods P7, P18, P45-P46: secondary study, not in protocol, exploratory, subgroup contrasts added after significance."
+          }
+        ],
+        "grade": [
+          {
+            "domain": "risk of bias",
+            "judgement": "serious",
+            "reason": "Exploratory, non-prespecified subgroup testing with self-reported outcome and selective time-point findings."
+          },
+          {
+            "domain": "inconsistency",
+            "judgement": "not applicable",
+            "reason": "Single study."
+          },
+          {
+            "domain": "indirectness",
+            "judgement": "not serious",
+            "reason": "The sample, interventions, and outcome match the clinical question, although the analysis is exploratory."
+          },
+          {
+            "domain": "imprecision",
+            "judgement": "serious",
+            "reason": "Small sample for moderator effects; CIs are wide for several interactions and the authors say the analysis was underpowered."
+          },
+          {
+            "domain": "publication bias",
+            "judgement": "not applicable",
+            "reason": "Single study."
+          }
+        ],
+        "clinical_significance": [
+          "The paper says age and sex subgroup effects exceeded VISA-H MCID, but the MCID value is not printed here.",
+          "The kinesiophobia interaction is statistically significant, but its clinical meaning is harder to judge because it is a per-point interaction.",
+          "The activity interaction at 52 weeks is statistically significant, but its clinical importance is uncertain without a printed MCID value.",
+          "Because the findings are unstable across time points, a meaningful effect cannot be ruled in or out for any subgroup from this study alone."
+        ],
+        "comparator_fairness": [
+          "The comparison was credible active care versus active care, not a sham or wait-list.",
+          "Contact time and credibility may still have differed, but the paper does not fully quantify expectation matching.",
+          "Shockwave included information review and return-to-activity planning in the last sessions, which partly narrows the contrast."
+        ],
+        "alternative_explanations": [
+          "Natural recovery over 26 to 52 weeks could explain some change.",
+          "Regression to the mean may contribute in subgroup analyses.",
+          "Placebo and expectation effects may differ between exercise-based care and shockwave therapy.",
+          "Multiple testing makes chance findings plausible, especially for time-specific modifiers."
+        ],
+        "spin": [
+          "The abstract and conclusion stress possible tailoring, but the results are exploratory and inconsistent across time points.",
+          "The discussion and conclusion may read more actionable than the data justify.",
+          "The paper does note the underpowered, hypothesis-generating nature of the analysis."
+        ],
+        "fit_with_evidence": [
+          "The source cites the main RCT showing no overall VISA-H difference between interventions, which this subgroup paper extends rather than contradicts.",
+          "No external review evidence was supplied in the source material.",
+          "The pattern is compatible with a playbook approach that treats subgroup signals as tentative, not definitive."
+        ],
+        "external_validity": [
+          "✓ Australian private-clinic physiotherapy setting.",
+          "✓ Adults with chronic PHT similar to sports-physio caseloads.",
+          "✗ Mean age was mid-40s; subgroup claims depend on older and male subsets.",
+          "✗ Findings come from one trial in Victoria, so transportability is limited."
+        ],
+        "would_change_my_mind": [
+          "A larger preregistered trial with prespecified subgroup hypotheses and replicated modifier effects would strengthen confidence.",
+          "A consistent modifier across all follow-up points would be more convincing than time-specific signals.",
+          "A systematic review pooling similar subgroup analyses could show whether these patterns recur.",
+          "A clearly reported MCID-linked subgroup effect with stable estimates would be more practice changing."
+        ],
+        "verification": {
+          "status": "disagreements",
+          "checked_by": "AI critic pass by a second model (full text); every number checked against the passages it cites; not clinician-reviewed",
+          "checked_at": "2026-12-08T21:12:25.993966+00:00",
+          "disagreements": [
+            {
+              "item": "appraisal.overall risk of bias",
+              "first": "some concerns",
+              "second": "high",
+              "why": "High selective-reporting bias makes overall RoB high.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.domains[1]",
+              "first": "{\"domain\": \"Deviations from intended interventions\", \"judgement\": \"low\", \"reason\": \"Interventions were delivered …",
+              "second": "{\"domain\": \"Deviations from intended interventions\", \"judgement\": \"unclear\", \"reason\": \"Open-label active treatments, …",
+              "why": "Current low judgement relies on absence of reporting.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "limits[4]",
+              "first": "Only one trial and one outcome were analysed.",
+              "second": "Baseline symptom duration and self-reported weight/BMI differed between groups.",
+              "why": "Visible baseline imbalances should appear in limitations.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.strengths[3]",
+              "first": "Baseline groups were similar.",
+              "second": "Follow-up completeness was generally good.",
+              "why": "Current baseline-similarity strength is misleading.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "results[0].verdict",
+              "first": "meaningful",
+              "second": "unclear",
+              "why": "CI does not clearly clear a meaningful threshold.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "results[1].verdict",
+              "first": "meaningful",
+              "second": "unclear",
+              "why": "CI does not clearly clear a meaningful threshold.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "results[3]",
+              "first": "{\"outcome\": \"Activity interaction\", \"timepoint\": \"52 weeks\", \"result\": \"Higher activity level favoured …",
+              "second": "{\"outcome\": \"Activity interaction\", \"timepoint\": \"52 weeks\", \"result\": \"Higher activity favoured PT; …",
+              "why": "Fixes word cap and avoids overstating clinical importance.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.clinical significance[0]",
+              "first": "The paper says the age 26-week and sex 52-week subgroup effects …",
+              "second": "The paper says age and sex subgroup effects exceeded VISA-H MCID, …",
+              "why": "Shortens to cap without losing meaning.",
+              "resolved": "Second reader's version used."
+            }
+          ],
+          "external": [],
+          "external_searched": "External ratings not searched for this automated edition."
+        }
+      },
+      "patient_explanation": "This study looked at whether some people with proximal hamstring tendinopathy seem to do better with physiotherapy or shockwave therapy. The results are interesting but early, so they are not strong enough to choose treatment on their own.",
+      "open_questions": [
+        "Do these modifiers replicate in a larger trial?",
+        "Do they hold when analysed as prespecified subgroups?",
+        "Would therapist or clinic effects change the pattern?"
+      ],
+      "key_findings": [
+        "No modifier was seen at 12 weeks.",
+        "Older age and male sex seemed to favour shockwave therapy at later time points.",
+        "Higher activity level seemed to favour physical therapy at 52 weeks.",
+        "The analysis was exploratory and underpowered.",
+        "Do not use one subgroup signal to dictate care."
+      ],
+      "type": "study",
+      "format": 2,
+      "item_id": "2026-W50-2",
+      "read_level": "full_text",
+      "source_ids": [
+        "study-2"
+      ],
+      "full_text": {
+        "status": "read",
+        "worth_getting": false,
+        "why": "Read the full source by AI; numbers checked against it."
+      },
+      "first_published": "2026-12-01"
+    },
+    {
+      "region": "hip and groin",
+      "title": "Piriformis syndrome review: low-certainty rehab evidence",
+      "evidence_tag": "established",
+      "evidence_note": "No pooled effects were reported; the review is narrative.",
+      "confidence": "certain",
+      "confidence_note": "Full text gave methods, study counts, RoB, and GRADE tables.",
+      "impact": "set_expectations",
+      "impact_line": "Expect possible short-term gains from manual therapy, exercise, and some injections, but the review rates the evidence low to very low.",
+      "summary": [
+        "42 studies; 1,971 participants; 29 RCTs.",
+        "Short-term pain and function signals favoured some manual and multimodal programmes.",
+        "Evidence certainty was low for short-term pain, function, and hip ROM; very low for long-term pain and function."
+      ],
+      "pico": {
+        "p": "Adults with piriformis syndrome or deep gluteal syndrome.",
+        "i": "Conservative rehabilitation, including manual therapy, exercise, modalities, dry needling, shockwave, and injections.",
+        "c": "Usual care, sham, wait-list, no treatment, or alternative conservative modalities.",
+        "o": "Pain, disability/function, hip ROM, and adverse events."
+      },
+      "key_numbers": [
+        {
+          "value": "42",
+          "label": "included studies"
+        },
+        {
+          "value": "1,971",
+          "label": "participants"
+        },
+        {
+          "value": "29",
+          "label": "RCTs"
+        },
+        {
+          "value": "LOW",
+          "label": "short-term pain certainty"
+        }
+      ],
+      "limits": [
+        "Narrative synthesis only; no meta-analysis.",
+        "Mixed piriformis syndrome and broader deep gluteal syndrome.",
+        "Many studies had high risk of bias.",
+        "English-language full text only.",
+        "Internal inconsistencies in study counts and citations."
+      ],
+      "condition": "Piriformis syndrome",
+      "playbook_step": "educate",
+      "bottom_line": "This review suggests manual therapy, exercise, and some minimally invasive options may help piriformis syndrome, but the evidence base is small, mixed, and mostly low certainty, so it supports cautious use rather than firm treatment ranking.",
+      "methods": {
+        "design": "Systematic review with narrative synthesis",
+        "setting": "Four databases plus reference checking and citation tracking",
+        "participants": "Adults with clinically diagnosed piriformis syndrome or deep gluteal syndrome",
+        "intervention": "Conservative and injection-based rehabilitation strategies",
+        "comparator": "Usual care, sham, wait-list, no treatment, alternative conservative modalities, or different dosages",
+        "follow_up": "Immediate to long term; review grouped outcomes as immediate, short-term, mid-term, and long-term",
+        "primary_outcome": "Pain intensity and functional disability"
+      },
+      "results": [
+        {
+          "outcome": "Pain",
+          "timepoint": "≤4 weeks",
+          "result": "Review found low-certainty signals favouring advanced manual therapies over basic stretching or no treatment.",
+          "meaning": "Likely short-term benefit, but uncertain.",
+          "detail": "GRADE table rated short-term pain as low certainty and narrative synthesis says manual therapies, especially MFR and MET, often outperformed stretching. No pooled effect size was reported.",
+          "verdict": "descriptive"
+        },
+        {
+          "outcome": "Function",
+          "timepoint": "≤4 weeks",
+          "result": "Review found low-certainty signals favouring multimodal programmes over single-modality approaches.",
+          "meaning": "Possible short-term functional gain.",
+          "detail": "GRADE table rated short-term functional disability as low certainty. The review highlights programmes combining strengthening, manual therapy, and neural mobilization as more favourable than stretching alone. No pooled effect size was reported.",
+          "verdict": "descriptive"
+        },
+        {
+          "outcome": "Hip ROM",
+          "timepoint": "all",
+          "result": "Manual therapy and exercise may improve hip internal rotation more than stretching alone.",
+          "meaning": "Small improvement possible.",
+          "detail": "GRADE rated hip internal rotation evidence as low certainty. The authors describe these gains as small and report narrative support from multiple RCTs.",
+          "verdict": "descriptive"
+        },
+        {
+          "outcome": "Adverse events",
+          "timepoint": "all",
+          "result": "Serious adverse events were reported as rare; common effects were transient and self-limiting.",
+          "meaning": "Safety signals were generally mild.",
+          "detail": "Examples included transient injection-site pain, mild post-needling soreness, and temporary pain during shockwave therapy. Certainty was moderate for adverse events.",
+          "verdict": "descriptive"
+        }
+      ],
+      "how_to_apply": [
+        "Use as a cautious overview, not a protocol.",
+        "Manual therapy plus exercise is the most supported conservative pattern.",
+        "Reserve dry needling, shockwave, or injections for selected refractory cases.",
+        "Do not assume one technique is clearly superior across all patients.",
+        "Expect heterogeneity in diagnosis, dose, and follow-up.",
+        "Discuss uncertainty explicitly with patients."
+      ],
+      "applies_to": [
+        "Adults diagnosed with piriformis syndrome or deep gluteal syndrome.",
+        "Clinic settings similar to outpatient physiotherapy or pain management."
+      ],
+      "not_for": [
+        "People with post-surgical cohorts or acute traumatic nerve injury.",
+        "A single treatment hierarchy across all piriformis presentations."
+      ],
+      "appraisal": {
+        "certainty": "very low",
+        "strengths": [
+          "Prospective PROSPERO registration.",
+          "PRISMA-aligned methods.",
+          "Dual screening, extraction, and quality assessment.",
+          "Wide search across four databases plus reference tracking."
+        ],
+        "weaknesses": [
+          "Narrative synthesis only.",
+          "Mixed piriformis syndrome and deep gluteal syndrome.",
+          "Many studies had high risk of bias.",
+          "No formal publication-bias assessment.",
+          "English-only inclusion."
+        ],
+        "funding_conflicts": "No competing interests declared; funding not reported.",
+        "appraised_from": "full_text",
+        "tool": "AMSTAR 2",
+        "overall_risk_of_bias": "some concerns",
+        "domains": [
+          {
+            "domain": "Protocol registered before review",
+            "judgement": "low",
+            "reason": "Protocol was prospectively registered in PROSPERO.",
+            "support": "Methods P14: registered CRD420251154880."
+          },
+          {
+            "domain": "Adequate literature search",
+            "judgement": "low",
+            "reason": "Search covered four databases plus reference lists and citation tracking.",
+            "support": "Methods P24, P41."
+          },
+          {
+            "domain": "Justified exclusions",
+            "judgement": "low",
+            "reason": "Full-text exclusions were listed with reasons.",
+            "support": "P17, P44, P66."
+          },
+          {
+            "domain": "Risk of bias assessed in included studies",
+            "judgement": "low",
+            "reason": "RoB 2 and ROBINS-I were applied to included studies.",
+            "support": "P53, P171, P207."
+          },
+          {
+            "domain": "Appropriate meta-analytic methods",
+            "judgement": "unclear",
+            "reason": "No meta-analysis was done, so this domain was not applicable.",
+            "support": "P59, P60, P63."
+          },
+          {
+            "domain": "RoB considered when interpreting results",
+            "judgement": "low",
+            "reason": "Narrative conclusions were explicitly weighted by study quality and RoB.",
+            "support": "P60, P285, P288, P302."
+          },
+          {
+            "domain": "Publication bias assessed",
+            "judgement": "some concerns",
+            "reason": "Publication bias was assessed qualitatively only; no formal method was possible without meta-analysis.",
+            "support": "P61, P303: qualitative only; no formal assessment."
+          }
+        ],
+        "grade": [
+          {
+            "domain": "risk of bias",
+            "judgement": "serious",
+            "reason": "Many included studies had high risk of bias, and the review says half of the RCTs were high risk or had concerns."
+          },
+          {
+            "domain": "inconsistency",
+            "judgement": "serious",
+            "reason": "Clinical and methodological heterogeneity prevented pooling and was cited as a downgrade reason."
+          },
+          {
+            "domain": "indirectness",
+            "judgement": "not serious",
+            "reason": "Population, interventions, and outcomes match piriformis syndrome rehabilitation questions."
+          },
+          {
+            "domain": "imprecision",
+            "judgement": "serious",
+            "reason": "No pooled 95% CI was reported, and the evidence base was small for several outcomes."
+          },
+          {
+            "domain": "publication bias",
+            "judgement": "serious",
+            "reason": "Formal assessment was not possible because of heterogeneity, and language restriction may have added bias."
+          }
+        ],
+        "clinical_significance": [
+          "No MCID or pooled effect estimate was reported, so clinical importance cannot be quantified from this review.",
+          "The authors describe short-term pain and function effects as potentially clinically useful, but the evidence is low certainty.",
+          "A meaningful benefit cannot be ruled out for manual therapy, exercise, or selected injections.",
+          "No NNT can be derived from the review."
+        ],
+        "comparator_fairness": [
+          "Comparators varied from wait-list and no treatment to active conservative care.",
+          "Some contrasts were probably fair; others may have favoured the index treatment by using weak comparators.",
+          "Expectation and dose were often mismatched across studies."
+        ],
+        "alternative_explanations": [
+          "Natural history and regression to the mean could explain some within-group improvement.",
+          "Co-interventions and differing treatment doses could have driven between-group differences.",
+          "Placebo and contextual effects are plausible for hands-on care and injections.",
+          "Differential attrition and baseline imbalance are possible in several lower-quality studies."
+        ],
+        "spin": [
+          "The abstract and conclusion mostly match the review question.",
+          "The narrative emphasis on favourable interventions may overstate certainty.",
+          "The review still acknowledges that evidence is preliminary and hypothesis-generating."
+        ],
+        "fit_with_evidence": [
+          "Consistent with the earlier conservative deep gluteal syndrome review cited by the authors, but still limited by mixed populations and low certainty.",
+          "Fits a cautious playbook approach: screen for red flags, then start with conservative care and individualise by response."
+        ],
+        "external_validity": [
+          "✓ Outpatient physiotherapy and pain-clinic settings resemble private practice.",
+          "✓ Adults and middle-aged samples are relevant to many caseloads.",
+          "✗ Many studies were small and from mixed diagnostic groups.",
+          "✗ Intervention details and follow-up were highly variable."
+        ],
+        "would_change_my_mind": [
+          "A large, well-blinded RCT with clear piriformis syndrome diagnosis, standardised dosing, and clinically important between-group benefit would strengthen confidence.",
+          "A meta-analysis of consistent trials showing durable benefit with narrow confidence intervals would also change this conclusion.",
+          "A better head-to-head comparison against credible active care could overturn the current uncertainty."
+        ],
+        "verification": {
+          "status": "disagreements",
+          "checked_by": "AI critic pass by a second model (full text); every number checked against the passages it cites; not clinician-reviewed",
+          "checked_at": "2026-12-08T21:12:25.993966+00:00",
+          "disagreements": [
+            {
+              "item": "appraisal.domains[5].domain",
+              "first": "Risk of bias considered when interpreting results",
+              "second": "RoB considered when interpreting results",
+              "why": "Matches required AMSTAR 2 domain name.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.domains[6].judgement",
+              "first": "high",
+              "second": "some concerns",
+              "why": "They assessed publication bias qualitatively, not formally.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.domains[6].reason",
+              "first": "Publication bias could not be formally assessed because of heterogeneity.",
+              "second": "Publication bias was assessed qualitatively only; no formal method was possible …",
+              "why": "Current high-risk judgement is too strong.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.domains[6].support",
+              "first": "P61, P303.",
+              "second": "P61, P303: qualitative only; no formal assessment.",
+              "why": "Support should match the revised judgement.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.certainty",
+              "first": "low",
+              "second": "very low",
+              "why": "Current GRADE rows downgrade high-certainty RCT evidence four levels.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "limits[+]",
+              "first": "(nothing)",
+              "second": "Internal inconsistencies in study counts and citations.",
+              "why": "Source sections conflict on RCT counts and some study labels.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "Second reader's concern",
+              "first": "Not raised in the first reading",
+              "second": "Raised by the second reader",
+              "why": "RCT count conflicts across sections: 29 included vs 28 appraised.",
+              "resolved": "left open"
+            },
+            {
+              "item": "Second reader's concern",
+              "first": "Not raised in the first reading",
+              "second": "Raised by the second reader",
+              "why": "Some study labels and citations appear mismatched within the review.",
+              "resolved": "left open"
+            }
+          ],
+          "external": [],
+          "external_searched": "External ratings not searched for this automated edition."
+        }
+      },
+      "patient_explanation": "Some treatments, especially manual therapy and exercise, may help piriformis syndrome pain and function, but the evidence is mixed and often low quality. That means we can use these treatments cautiously, while watching closely to see what helps you personally.",
+      "open_questions": [
+        "Which subgroup benefits most from manual therapy or exercise?",
+        "What dose and duration are best for each treatment?",
+        "Do short-term gains last beyond three months?",
+        "Which diagnosis criteria best separate piriformis syndrome from other deep gluteal pain?"
+      ],
+      "key_findings": [
+        "42 studies were included, but most were small and varied.",
+        "Low-certainty evidence favoured some manual and multimodal programmes.",
+        "Long-term benefit is very uncertain.",
+        "Adverse events were usually mild and transient."
+      ],
+      "type": "study",
+      "format": 2,
+      "item_id": "2026-W50-3",
+      "read_level": "full_text",
+      "source_ids": [
+        "study-3"
+      ],
+      "full_text": {
+        "status": "read",
+        "worth_getting": false,
+        "why": "Read the full source by AI; numbers checked against it."
+      },
+      "first_published": "2026-11-24"
+    },
+    {
+      "region": "hip and groin",
+      "title": "Cup overhang stood out, but thresholds stay uncertain",
+      "evidence_tag": "practice_gap",
+      "evidence_note": "Full text only; no external ratings were available in the supplied source.",
+      "confidence": "certain",
+      "confidence_note": "Methods, results, and limitations are reported in the full text.",
+      "impact": "changes_what_i_say",
+      "impact_line": "I would say cup overhang is the most consistently reported risk factor, but not a usable universal cut-off.",
+      "summary": [
+        "17 observational studies; 7,156 patients and 7,873 hips.",
+        "Cup overhang pooled to OR 13.63, but the CI was very wide.",
+        "The review was comprehensive, but protocol registration was absent.",
+        "Most evidence was retrospective and heterogeneous, so this is hypothesis-generating."
+      ],
+      "pico": {
+        "p": "People after total hip arthroplasty at risk of iliopsoas tendinopathy.",
+        "i": "Patient-, surgical-, and implant-related factors.",
+        "c": "No single intervention comparator; association review.",
+        "o": "Risk factors associated with iliopsoas tendinopathy."
+      },
+      "key_numbers": [
+        {
+          "value": "17",
+          "label": "studies included"
+        },
+        {
+          "value": "7,156",
+          "label": "patients in review"
+        },
+        {
+          "value": "13.63",
+          "label": "pooled OR for cup overhang"
+        },
+        {
+          "value": "65.3%",
+          "label": "heterogeneity I²"
+        }
+      ],
+      "limits": [
+        "Protocol was not prospectively registered.",
+        "Included studies were observational, mostly retrospective.",
+        "Diagnostic criteria for IPT varied across studies.",
+        "Publication bias was not formally assessed.",
+        "Thresholds for overhang varied too widely for a universal cut-off."
+      ],
+      "condition": "Iliopsoas tendinopathy after total hip arthroplasty",
+      "playbook_step": "classify",
+      "bottom_line": "Acetabular cup overhang is the clearest repeatedly reported risk factor for iliopsoas tendinopathy after THA, with a pooled association, but the evidence is heterogeneous and too uncertain to support one clinical threshold.",
+      "methods": {
+        "design": "Systematic review and meta-analysis of observational studies",
+        "setting": "PubMed, Scopus, and Cochrane Library; studies published 2003 to 2025",
+        "participants": "17 studies; 7,156 patients and 7,873 hips after primary THA",
+        "intervention": "Assessment of patient-, surgical-, and implant-related risk factors",
+        "comparator": "Varied study-specific comparator groups or reference categories",
+        "follow_up": "Not reported as a single pooled follow-up",
+        "primary_outcome": "Risk factors associated with iliopsoas tendinopathy"
+      },
+      "results": [
+        {
+          "outcome": "Cup overhang",
+          "timepoint": "pooled",
+          "result": "Pooled OR 13.63; 95% CI 1.26 to 147.55",
+          "effect": "Association favoured higher risk with greater overhang.",
+          "meaning": "Association, but size uncertain",
+          "detail": "Three studies were pooled with a random-effects model and Hartung-Knapp adjustment. Heterogeneity was moderate to substantial.",
+          "verdict": "unclear"
+        },
+        {
+          "outcome": "Cup overhang",
+          "timepoint": "individual studies",
+          "result": "ORs ranged from 5.53 to 35.2",
+          "effect": "All reported estimates were above 1.",
+          "meaning": "Consistent direction",
+          "detail": "Five studies reported greater anterior cup overhang as a risk factor, with positive correlations across the reported thresholds.",
+          "verdict": "descriptive"
+        },
+        {
+          "outcome": "Cup protrusion",
+          "timepoint": "individual studies",
+          "result": "OR 1.16 to 15.43; p = 0.05",
+          "effect": "Greater protrusion was associated with higher risk.",
+          "meaning": "Possible association",
+          "detail": "Reported thresholds for protrusion varied across studies, so this is not a single stable cut-point.",
+          "verdict": "unclear"
+        }
+      ],
+      "how_to_apply": [
+        "Treat cup overhang as a red flag when reviewing painful THA cases.",
+        "Do not use the paper as support for one universal millimetre threshold.",
+        "Interpret radiographic risk factors alongside symptoms and other causes of groin pain.",
+        "Expect the strongest signal from implant positioning factors, not from one patient trait.",
+        "Use this to guide hypothesis-driven review, not to diagnose IPT on imaging alone."
+      ],
+      "applies_to": [
+        "Painful primary THA",
+        "Cases where cup position is being reviewed",
+        "Patients with groin pain suggestive of IPT"
+      ],
+      "not_for": [
+        "A standalone diagnostic rule",
+        "A universal imaging cut-off",
+        "Non-THA groin pain"
+      ],
+      "appraisal": {
+        "certainty": "very low",
+        "strengths": [
+          "Comprehensive search across three databases.",
+          "Independent screening and extraction by two reviewers.",
+          "Random-effects meta-analysis with Hartung-Knapp adjustment.",
+          "Many clinically relevant implant and patient factors were summarised."
+        ],
+        "weaknesses": [
+          "No prospective protocol registration.",
+          "Observational evidence dominated.",
+          "Risk of bias details were moved to supplement.",
+          "Outcome definitions varied across studies.",
+          "Publication bias was not formally assessed."
+        ],
+        "funding_conflicts": "No financial or material support; authors reported none declared.",
+        "appraised_from": "full_text",
+        "tool": "AMSTAR 2",
+        "overall_risk_of_bias": "high",
+        "domains": [
+          {
+            "domain": "Protocol registered before review",
+            "judgement": "high",
+            "reason": "Protocol was developed before searching, but it was not prospectively registered.",
+            "support": "Methods P9: protocol developed, not prospectively registered."
+          },
+          {
+            "domain": "Adequate literature search",
+            "judgement": "low",
+            "reason": "Search covered three databases from inception, used MeSH and free text, and screened references.",
+            "support": "Methods P14: PubMed, Scopus, Cochrane, reference lists."
+          },
+          {
+            "domain": "Justified exclusions",
+            "judgement": "unclear",
+            "reason": "Exclusions were listed, but a full table of excluded studies with reasons is not reported in the main text.",
+            "support": "Methods P12, Results P26: criteria and counts reported; exclusion list not shown."
+          },
+          {
+            "domain": "Risk of bias assessed in included studies",
+            "judgement": "low",
+            "reason": "Included studies were assessed with MINORS or ROBINS-I by two reviewers.",
+            "support": "Methods P19-P20, Results P35-P36."
+          },
+          {
+            "domain": "Appropriate meta-analytic methods",
+            "judgement": "low",
+            "reason": "Random-effects inverse-variance meta-analysis with Hartung-Knapp adjustment was used for sufficiently comparable studies.",
+            "support": "Methods P22-P23."
+          },
+          {
+            "domain": "RoB considered when interpreting results",
+            "judgement": "some concerns",
+            "reason": "Discussion notes retrospective designs and diagnostic heterogeneity, but does not clearly weight the pooled estimate by study-level bias.",
+            "support": "Discussion P105-P107."
+          },
+          {
+            "domain": "Publication bias assessed",
+            "judgement": "high",
+            "reason": "Publication bias was mentioned as a possibility, but no formal assessment is reported.",
+            "support": "Discussion P106."
+          }
+        ],
+        "grade": [
+          {
+            "domain": "risk of bias",
+            "judgement": "serious",
+            "reason": "Most included studies were retrospective observational designs with common bias from confounding, selection, and outcome measurement."
+          },
+          {
+            "domain": "inconsistency",
+            "judgement": "serious",
+            "reason": "The pooled overhang result had moderate heterogeneity, I² = 65.3%, and individual thresholds varied widely."
+          },
+          {
+            "domain": "indirectness",
+            "judgement": "not serious",
+            "reason": "The review directly addressed risk factors for IPT after primary THA."
+          },
+          {
+            "domain": "imprecision",
+            "judgement": "very serious",
+            "reason": "Only three studies contributed, and the 95% CI was very wide (1.26 to 147.55)."
+          },
+          {
+            "domain": "publication bias",
+            "judgement": "serious",
+            "reason": "Only three studies contributed, and publication bias was not formally assessed."
+          }
+        ],
+        "clinical_significance": [
+          "No MCID or smallest worthwhile change is reported for a risk-factor OR, so clinical thresholding is uncertain.",
+          "The pooled association is statistically positive, but the CI is too wide to support a precise cut-off.",
+          "A clinically useful effect remains plausible, but the paper cannot define when overhang becomes actionable.",
+          "No NNT can be derived from these association data."
+        ],
+        "comparator_fairness": [
+          "No single comparator intervention applies; this is an association review.",
+          "Where studies compared exposed vs unexposed groups, the comparator was study-defined rather than a trial control.",
+          "Dose and expectation matching are not applicable."
+        ],
+        "alternative_explanations": [
+          "Confounding is plausible because component position, anatomy, and surgical complexity may cluster together.",
+          "Differential diagnostic criteria could create apparent risk-factor differences.",
+          "Retrospective case selection and regression to the mean may affect associations.",
+          "Co-interventions and postoperative imaging work-up could differ between groups."
+        ],
+        "spin": [
+          "Conclusions are cautious about thresholds.",
+          "They still imply counselling and technique changes from low-certainty, hypothesis-generating associations."
+        ],
+        "fit_with_evidence": [
+          "Consistent with the playbook for groin pain after THA: first look at implant position and exclude other causes.",
+          "The paper extends prior individual-study reports by synthesising overhang as the most consistent signal.",
+          "No external systematic review was supplied for cross-checking in this source."
+        ],
+        "external_validity": [
+          "Reasonable for THA patients seen in orthopaedic or sports-hip practice.",
+          "Less directly transferable to general groin pain cases without arthroplasty.",
+          "The mix of retrospective cohorts, case-controls, and imaging studies lowers real-world precision.",
+          "The review spans 2003 to 2025, but country-level applicability is not reported."
+        ],
+        "would_change_my_mind": [
+          "A prospectively registered review with standardised IPT definitions and patient-level synthesis.",
+          "A higher-quality meta-analysis showing a reproducible, clinically useful overhang threshold.",
+          "Prospective cohort data showing the same risk factors after adjustment for anatomy and surgical variables."
+        ],
+        "verification": {
+          "status": "disagreements",
+          "checked_by": "AI critic pass by a second model (full text); every number checked against the passages it cites; not clinician-reviewed",
+          "checked_at": "2026-12-08T21:12:25.993966+00:00",
+          "disagreements": [
+            {
+              "item": "appraisal.certainty",
+              "first": "low",
+              "second": "very low",
+              "why": "Observational evidence with four downgrades bottoms out at very low.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.grade[3].reason",
+              "first": "The pooled OR 13.63 had a very wide 95% CI from …",
+              "second": "Only three studies contributed, and the 95% CI was very wide …",
+              "why": "Imprecision should note sparse evidence and wide CI.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.grade[4].reason",
+              "first": "The authors state publication bias cannot be excluded, and no formal …",
+              "second": "Only three studies contributed, and publication bias was not formally assessed.",
+              "why": "Justifies suspected publication bias more clearly.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "results[0].meaning",
+              "first": "Likely meaningful association",
+              "second": "Association, but size uncertain",
+              "why": "Wide CI makes effect size clinically uncertain.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "results[0].verdict",
+              "first": "meaningful",
+              "second": "unclear",
+              "why": "No clear clinically useful estimate from this CI.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "appraisal.spin",
+              "first": "[\"The abstract and conclusion stay close to the primary finding.\", \"The …",
+              "second": "[\"Conclusions are cautious about thresholds.\", \"They still imply counselling and technique …",
+              "why": "Authors slightly over-apply low-certainty associations.",
+              "resolved": "Second reader's version used."
+            },
+            {
+              "item": "Second reader's concern",
+              "first": "Not raised in the first reading",
+              "second": "Raised by the second reader",
+              "why": "Cup prominence thresholds conflict between text and Table I.",
+              "resolved": "left open"
+            }
+          ],
+          "external": [],
+          "external_searched": "External ratings not searched for this automated edition."
+        }
+      },
+      "patient_explanation": "After hip replacement, the position of the cup can matter for groin pain from the iliopsoas tendon. This review suggests cup overhang is the clearest risk factor, but the exact threshold is still uncertain.",
+      "open_questions": [
+        "What overhang threshold is clinically useful?",
+        "Which imaging measure best predicts symptoms?",
+        "Do adjusted prospective cohorts confirm these associations?"
+      ],
+      "key_findings": [
+        "Cup overhang was the strongest repeated risk factor.",
+        "The pooled estimate was large, but uncertain.",
+        "The evidence base was observational and heterogeneous.",
+        "No universal imaging cut-off is ready for practice."
+      ],
+      "type": "study",
+      "format": 2,
+      "item_id": "2026-W50-4",
+      "read_level": "full_text",
+      "source_ids": [
+        "study-4"
+      ],
+      "full_text": {
+        "status": "read",
+        "worth_getting": false,
+        "why": "Read the full source by AI; numbers checked against it."
+      },
+      "first_published": "2026-11-18"
+    }
+  ],
+  "on_the_radar": [],
+  "filtered_out": [],
+  "sources": [
+    {
+      "id": "study-1",
+      "citation": "Meyer ML, McLean SA, Keefe FJ, Weinberger M, Bush M, Quackenbush E, Kroenke K, Weaver MA, Kerns RD, Hurka-Richardson K, Platts-Mills TF. Educational Video and Telecare for Acute Musculoskeletal Pain in Older Adults: A Randomized Clinical Trial. JAMA network open 2026.",
+      "verified": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117733/",
+      "doi": "10.1001/jamanetworkopen.2026.46620",
+      "pmid": "43117733"
+    },
+    {
+      "id": "study-2",
+      "citation": "Rich ALF, Ford JJ, Cook JL, Hahne AJ. Identifying who benefits most from physical therapy or shockwave therapy in proximal hamstring tendinopathy: an exploratory effect modifier analysis of a randomized clinical trial. Physical therapy 2026.",
+      "verified": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117066/",
+      "doi": "10.1093/ptj/pzag108",
+      "pmid": "43117066"
+    },
+    {
+      "id": "study-3",
+      "citation": "Aali S, Rezazadeh F, Moradzadeh N, Grosz WR, Elden Å, Ardigò LP, Badicu G. Conservative management of piriformis syndrome: a systematic review of rehabilitation approaches and clinical outcomes. Archives of orthopaedic and trauma surgery 2026.",
+      "verified": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43079113/",
+      "doi": "10.1007/s00402-026-06571-2",
+      "pmid": "43079113"
+    },
+    {
+      "id": "study-4",
+      "citation": "Romero Padron MA, Darling AJ, Rodriguez AR, Kossoff NR, Millet Herrera JL, Everhart JS. Risk factor for developing iliopsoas tendinopathy after total hip arthroplasty : a systematic review and meta-analysis. Bone & joint open 2026.",
+      "verified": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43044657/",
+      "doi": "10.1302/2633-1462.711.bjo-2026-0154.r2",
+      "pmid": "43044657"
+    }
+  ]
+}
